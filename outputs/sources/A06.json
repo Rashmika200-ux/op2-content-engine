@@ -1,0 +1,40 @@
+{
+  "asset_id": "A06",
+  "platform": "Instagram",
+  "format": "Short video",
+  "content_pillar": "Platform-native storytelling",
+  "hook": "Your first two seconds need one clear promise.",
+  "caption": "A short video has little room for a slow introduction. Open with the question, problem or result the viewer will get from the next few seconds. Then keep the narration focused on one idea and use readable on-screen text. #ShortFormVideo #ReelsStrategy #CreatorTips",
+  "cta": "Review your next video hook before editing.",
+  "hashtags": [
+    "#ShortFormVideo",
+    "#ReelsStrategy",
+    "#CreatorTips"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "SKIP THE LONG INTRO",
+      "narration": "Start with the problem your viewer recognises."
+    },
+    {
+      "on_screen_text": "MAKE ONE PROMISE",
+      "narration": "Tell them what useful idea this video will explain."
+    },
+    {
+      "on_screen_text": "PROVE THE PROMISE",
+      "narration": "Use one example or practical step. Avoid unrelated points."
+    },
+    {
+      "on_screen_text": "END WITH A NEXT STEP",
+      "narration": "Give the viewer one relevant action to take."
+    }
+  ],
+  "source_claims": [
+    "The source article recommends a strong opening for short vertical video.",
+    "Short video should use concise narration and readable on-screen text."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-07"
+}

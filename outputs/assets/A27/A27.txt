@@ -1,0 +1,10 @@
+Rights checks belong inside the workflow, not at the end.
+
+Repurposing often brings footage, photographs, music, fonts, logos and voices into a new context. Before using any of them, check that you own the material, have permission or can lawfully license it.
+
+Also review names, dates, product descriptions and factual statements against the original source. If AI-generated media is used, check whether the destination requires a label.
+
+A repeatable workflow should make these checks visible. A blank rights field is not a green light to publish.
+
+Add a rights-status check to every asset before scheduling.
+#ContentRights #CreatorSafety #ContentWorkflow

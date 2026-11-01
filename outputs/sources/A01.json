@@ -1,0 +1,45 @@
+{
+  "asset_id": "A01",
+  "platform": "Instagram",
+  "format": "Short video",
+  "content_pillar": "Editorial repurposing",
+  "hook": "One 20-minute recording can give you five different content angles.",
+  "caption": "Before planning another recording, revisit one you already made. A useful podcast episode can contain a short clip, a carousel lesson, a LinkedIn insight, a quote and a newsletter idea. The key is to extract ideas with context, then adapt each one for its audience. Repurposing is editorial work, not copy-paste. #ContentRepurposing #CreatorWorkflow #InstagramReels",
+  "cta": "Save this five-format checklist for your next recording.",
+  "hashtags": [
+    "#ContentRepurposing",
+    "#CreatorWorkflow",
+    "#InstagramReels"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "ONE RECORDING. FIVE FORMATS.",
+      "narration": "Before you record something new, look at what you have already made."
+    },
+    {
+      "on_screen_text": "1. FIND THE IDEA",
+      "narration": "Review the episode and mark a useful explanation, example or question."
+    },
+    {
+      "on_screen_text": "2. MATCH THE FORMAT",
+      "narration": "Turn one moment into a short video, then adapt another insight into a carousel or post."
+    },
+    {
+      "on_screen_text": "3. REVIEW THE CONTEXT",
+      "narration": "Check every version against the original so the meaning stays accurate."
+    },
+    {
+      "on_screen_text": "REUSE THE IDEA, NOT THE SAME POST",
+      "narration": "One recording. Multiple useful ideas. Less repetitive work."
+    }
+  ],
+  "source_claims": [
+    "A long-form source can contain multiple useful ideas.",
+    "Derivative assets should be adapted to each platform.",
+    "Human review should preserve context and accuracy."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-02"
+}

@@ -1,0 +1,44 @@
+{
+  "asset_id": "A04",
+  "platform": "Instagram",
+  "format": "Short video",
+  "content_pillar": "Platform-native storytelling",
+  "hook": "Stop copying the same clip everywhere. Adapt the idea instead.",
+  "caption": "One source can support several posts, but each version should do a different job. A short video needs one clear takeaway. A carousel can teach a sequence. A LinkedIn post can explain the reasoning. Reuse the idea; redesign the experience. #SocialMediaStrategy #ContentRepurposing #ReelsTips",
+  "cta": "Share this with someone planning a multi-platform week.",
+  "hashtags": [
+    "#SocialMediaStrategy",
+    "#ContentRepurposing",
+    "#ReelsTips"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "DON'T COPY-PASTE",
+      "narration": "One source does not mean one identical post everywhere."
+    },
+    {
+      "on_screen_text": "VIDEO: ONE TAKEAWAY",
+      "narration": "Give a short video one idea and a quick opening."
+    },
+    {
+      "on_screen_text": "CAROUSEL: A SEQUENCE",
+      "narration": "Break a process into steps, with one job per slide."
+    },
+    {
+      "on_screen_text": "LINKEDIN: THE REASONING",
+      "narration": "Explain why the recommendation matters and invite discussion."
+    },
+    {
+      "on_screen_text": "SAME IDEA. DIFFERENT EXPERIENCE.",
+      "narration": "Adapt the message to the way each audience consumes it."
+    }
+  ],
+  "source_claims": [
+    "Short videos, carousels and LinkedIn posts serve different presentation needs.",
+    "Each derivative should be useful independently."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-05"
+}

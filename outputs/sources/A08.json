@@ -1,0 +1,45 @@
+{
+  "asset_id": "A08",
+  "platform": "Instagram",
+  "format": "Short video",
+  "content_pillar": "Responsible creator workflow",
+  "hook": "Before scheduling, run this five-point editorial check.",
+  "caption": "Check the source meaning, names and dates, hook accuracy, readability and rights. Then add a tracking link and choose one metric that fits the format. A draft is not automatically ready just because a file exists. #ContentQuality #CreatorWorkflow #SocialMediaTips",
+  "cta": "Save this pre-scheduling checklist.",
+  "hashtags": [
+    "#ContentQuality",
+    "#CreatorWorkflow",
+    "#SocialMediaTips"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "BEFORE YOU SCHEDULE...",
+      "narration": "Pause for a quick editorial check."
+    },
+    {
+      "on_screen_text": "CHECK THE SOURCE",
+      "narration": "Does the post preserve the original meaning and context?"
+    },
+    {
+      "on_screen_text": "CHECK THE ASSET",
+      "narration": "Is the hook accurate and the text readable?"
+    },
+    {
+      "on_screen_text": "CHECK RIGHTS + TRACKING",
+      "narration": "Confirm permissions, link and one relevant metric."
+    },
+    {
+      "on_screen_text": "THEN MARK IT READY",
+      "narration": "Keep the review status visible until every check passes."
+    }
+  ],
+  "source_claims": [
+    "Derivative assets should be checked against the original source.",
+    "Rights should be checked for footage, images, music, fonts, logos and voices.",
+    "Each asset should have a tracking link and primary metric."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-09"
+}

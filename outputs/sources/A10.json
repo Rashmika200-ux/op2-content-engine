@@ -1,0 +1,44 @@
+{
+  "asset_id": "A10",
+  "platform": "YouTube Shorts",
+  "format": "Short video",
+  "content_pillar": "Measurement and consistency",
+  "hook": "A weekly content plan starts with a source, not a blank page.",
+  "caption": "At the start of the week, choose one useful recording. Identify its central promise, select moments that stand alone and map each idea to a suitable format. Review the derivatives, prepare the schedule and leave room for a smaller, stronger batch if the source has limited depth. #WeeklyPlanning #ContentCalendar #YouTubeShorts",
+  "cta": "Try a 15-minute source review before planning your next week.",
+  "hashtags": [
+    "#WeeklyPlanning",
+    "#ContentCalendar",
+    "#YouTubeShorts"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "START WITH ONE SOURCE",
+      "narration": "Choose a recording that teaches or explains something useful."
+    },
+    {
+      "on_screen_text": "WRITE THE CENTRAL PROMISE",
+      "narration": "What should the audience understand or be able to do?"
+    },
+    {
+      "on_screen_text": "MARK STANDALONE MOMENTS",
+      "narration": "Find explanations, steps, questions and examples."
+    },
+    {
+      "on_screen_text": "MATCH FORMATS + REVIEW",
+      "narration": "Adapt each idea and check it against the source."
+    },
+    {
+      "on_screen_text": "PLAN A USEFUL WEEK",
+      "narration": "Quality and relevance matter more than filling every slot."
+    }
+  ],
+  "source_claims": [
+    "A weekly map can use one source to plan varied content across days.",
+    "A smaller, stronger batch is better than a larger batch of filler."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-11"
+}

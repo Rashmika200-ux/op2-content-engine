@@ -1,0 +1,35 @@
+{
+  "brand": "IncuBrix",
+  "website": "https://www.incubrix.com/",
+  "positioning": "Creator-first content workflow platform. Create with purpose. Publish without limits.",
+  "audience": ["podcasters", "YouTubers", "video-first creators", "expert-led creators", "coaches", "educators", "founders", "small content teams"],
+  "voice": ["practical", "creator-first", "clear", "confident but not hype-driven", "helpful", "human"],
+  "publicly_described_capabilities": [
+    "content insights and topic discovery",
+    "video repurposing and suggested clips from long-form content",
+    "transcript-based editing",
+    "voiceover and digital-avatar workflows",
+    "word-by-word captions",
+    "multi-platform publishing and scheduling described on the website"
+  ],
+  "publicly_marked_coming_soon": [
+    "Content Performance analytics dashboard",
+    "100+ language translation",
+    "Always-on-brand settings",
+    "Team Workspace"
+  ],
+  "claim_rules": [
+    "Do not present features marked coming soon as available.",
+    "Do not invent customer names, testimonials, performance statistics, or product results.",
+    "Do not promise virality, guaranteed growth, or guaranteed engagement.",
+    "Distinguish publicly described capabilities from features personally tested in the product."
+  ],
+  "brand_visual_direction": {
+    "primary": "#10243A",
+    "accent": "#27D7C5",
+    "secondary": "#4779A8",
+    "background": "#F5F8FB",
+    "text": "#10243A",
+    "note": "Initial proposal based on the public brand presentation; verify exact brand guidelines before final publishing."
+  }
+}

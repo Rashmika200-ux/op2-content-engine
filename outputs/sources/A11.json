@@ -1,0 +1,43 @@
+{
+  "asset_id": "A11",
+  "platform": "Instagram",
+  "format": "Carousel",
+  "content_pillar": "Editorial repurposing",
+  "hook": "Turn one long-form recording into a content source map.",
+  "caption": "Before you start cutting clips, map the ideas inside the recording. This four-field template keeps each derivative connected to its source and gives your editor enough context to review it. #ContentWorkflow #PodcastRepurposing #InstagramCarousel",
+  "cta": "Save this template and use it on your next recording.",
+  "hashtags": [
+    "#ContentWorkflow",
+    "#PodcastRepurposing",
+    "#InstagramCarousel"
+  ],
+  "slides": [
+    {
+      "title": "Start with the source",
+      "body": "Choose one podcast, tutorial, webinar or walkthrough with a clear subject."
+    },
+    {
+      "title": "1. Timestamp or section",
+      "body": "Record exactly where the useful moment appears in the original."
+    },
+    {
+      "title": "2. Key idea",
+      "body": "Summarise the point in one sentence. Keep it faithful to the speaker."
+    },
+    {
+      "title": "3. Supporting context",
+      "body": "Note what the audience needs to understand the point accurately."
+    },
+    {
+      "title": "4. Potential format",
+      "body": "Choose a clip, carousel, LinkedIn post or another format that suits the idea."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source map contains timestamp or section, key idea, supporting context and potential format."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-12"
+}

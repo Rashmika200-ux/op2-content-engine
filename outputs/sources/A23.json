@@ -1,0 +1,23 @@
+{
+  "asset_id": "A23",
+  "platform": "LinkedIn",
+  "format": "Text post",
+  "content_pillar": "Editorial repurposing",
+  "hook": "A useful clip needs enough context to stand on its own.",
+  "caption": "When selecting moments from a recording, drama is an easy shortcut. It is not always the most useful choice.\n\nLook for a moment that contains a clear explanation, practical step, answer, misconception or example. Then review the surrounding conversation. Was the speaker making a general point, sharing an opinion or illustrating one specific case?\n\nA clip should make sense to someone who has not watched the full episode. That does not mean stripping away nuance. It means editing carefully enough that the original meaning survives.\n\nContext is not extra. It is part of the asset.",
+  "cta": "What is your test for a standalone clip?",
+  "hashtags": [
+    "#VideoRepurposing",
+    "#PodcastClips",
+    "#ContentQuality"
+  ],
+  "slides": [],
+  "video_script": [],
+  "source_claims": [
+    "A good standalone moment may be a clear explanation, practical step, misconception, useful example, strong question or concise summary.",
+    "Context is needed to preserve the speaker's intended meaning."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-24"
+}

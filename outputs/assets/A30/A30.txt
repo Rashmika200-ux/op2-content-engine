@@ -1,0 +1,10 @@
+Automation should remove repetition without hiding judgement.
+
+A repeatable content workflow can flag missing captions, empty calls to action, duplicate hooks, unsupported claims and incomplete rights checks. It can keep editable sources and final files together, too.
+
+But automation should not silently overwrite an earlier asset or mark a draft ready just because a file exists. A useful system reports what it created, how long the run took and which items still need human attention.
+
+The goal is not to remove editorial judgement. It is to make good judgement easier to apply consistently.
+
+What is one repetitive content task you would automate while keeping human review?
+#MarketingAutomation #ContentOperations #HumanInTheLoop

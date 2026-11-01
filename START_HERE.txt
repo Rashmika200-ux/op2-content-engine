@@ -1,0 +1,19 @@
+OPTION 2 PROJECT START
+
+1) Extract this ZIP.
+2) Open the extracted folder (incubrix_option2_engine) in VS Code.
+3) Open Terminal > New Terminal. Select PowerShell.
+4) Run this FIRST and send the output:
+
+   py -3 --version
+
+5) If it reports Python 3.10 or newer, run these commands exactly once:
+
+   py -3 -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install --upgrade pip
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   .\.venv\Scripts\python.exe run.py prepare
+
+This uses the same local Python environment for the entire project. Do not install Docker Desktop, Streamlit, Node, or a separate FFmpeg package. imageio-ffmpeg provides the FFmpeg binary used by this project.
+
+Do not run `validate` or `build` yet. We still need to add and review the complete content_plan.json first.

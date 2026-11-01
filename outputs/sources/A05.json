@@ -1,0 +1,44 @@
+{
+  "asset_id": "A05",
+  "platform": "LinkedIn",
+  "format": "Short video",
+  "content_pillar": "Responsible creator workflow",
+  "hook": "A source map can stop your content from losing its context.",
+  "caption": "Before turning a recording into posts, create a simple source map: timestamp or section, key idea, supporting context and potential format. It makes every derivative easier to trace to the original and helps reviewers check meaning before publishing. #ContentOperations #CreatorWorkflow #ContentStrategy",
+  "cta": "Save this four-field source-map method.",
+  "hashtags": [
+    "#ContentOperations",
+    "#CreatorWorkflow",
+    "#ContentStrategy"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "CAN YOU TRACE THIS POST?",
+      "narration": "Every derivative should lead back to its original source."
+    },
+    {
+      "on_screen_text": "FIELD 1: TIMESTAMP",
+      "narration": "Record the moment or section where the idea appears."
+    },
+    {
+      "on_screen_text": "FIELD 2: KEY IDEA + CONTEXT",
+      "narration": "Write the takeaway and the surrounding explanation."
+    },
+    {
+      "on_screen_text": "FIELD 3: FORMAT",
+      "narration": "Note whether it could become a clip, carousel or post."
+    },
+    {
+      "on_screen_text": "TRACE BEFORE YOU PUBLISH",
+      "narration": "A source map makes context checks practical."
+    }
+  ],
+  "source_claims": [
+    "A source map can record timestamp, key idea, supporting context and potential format.",
+    "Traceability helps reduce out-of-context derivatives."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-06"
+}

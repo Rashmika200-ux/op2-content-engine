@@ -1,0 +1,27 @@
+{
+  "asset_id": "A19",
+  "platform": "LinkedIn",
+  "format": "Graphic",
+  "content_pillar": "Responsible creator workflow",
+  "hook": "Context is part of accuracy.",
+  "caption": "A sentence can sound like a universal rule when it was only an example in the original conversation. Keep the surrounding context attached to every extracted moment. #ContentAccuracy #EditorialStandards #LinkedInCreators",
+  "cta": "Add context as a required field in your content tracker.",
+  "hashtags": [
+    "#ContentAccuracy",
+    "#EditorialStandards",
+    "#LinkedInCreators"
+  ],
+  "slides": [
+    {
+      "title": "Keep the context with the quote.",
+      "body": "Do not turn an example, opinion or personal experience into a proven universal fact."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source article warns against turning an example or opinion into a proven fact."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-20"
+}

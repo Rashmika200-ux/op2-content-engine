@@ -1,0 +1,6 @@
+Carousel slide order:
+A15_slide_01.png
+A15_slide_02.png
+A15_slide_03.png
+A15_slide_04.png
+A15_slide_05.png

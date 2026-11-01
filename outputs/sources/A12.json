@@ -1,0 +1,44 @@
+{
+  "asset_id": "A12",
+  "platform": "Instagram",
+  "format": "Carousel",
+  "content_pillar": "Audience-first planning",
+  "hook": "Five questions to answer before choosing a content format.",
+  "caption": "A format-first workflow can produce content that looks polished but misses the audience's real need. Start with these five questions, then choose the format that makes the idea easiest to understand. #ContentPlanning #AudienceFirst #CreatorTips",
+  "cta": "Save this five-question planning sequence.",
+  "hashtags": [
+    "#ContentPlanning",
+    "#AudienceFirst",
+    "#CreatorTips"
+  ],
+  "slides": [
+    {
+      "title": "Before you choose a format...",
+      "body": "Start with the audience and the useful outcome, not the platform trend."
+    },
+    {
+      "title": "1. Who needs this?",
+      "body": "Name the audience clearly: first-time viewer, returning subscriber, editor or learner."
+    },
+    {
+      "title": "2. What are they asking?",
+      "body": "Write the question, problem or decision the content should help with."
+    },
+    {
+      "title": "3. What should they take away?",
+      "body": "Define one central promise and one useful next action."
+    },
+    {
+      "title": "4. Which format helps most?",
+      "body": "Use video for a quick idea, carousel for steps or a post for deeper reasoning."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source recommends defining the audience and central promise before choosing formats.",
+    "Different formats should be selected to make the idea easier to understand."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-13"
+}

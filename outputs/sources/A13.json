@@ -1,0 +1,43 @@
+{
+  "asset_id": "A13",
+  "platform": "LinkedIn",
+  "format": "Carousel",
+  "content_pillar": "Responsible creator workflow",
+  "hook": "The five checks between a draft and a ready-to-publish asset.",
+  "caption": "A draft is not ready just because it exists. Use this review sequence to protect accuracy, platform fit, rights and measurement before scheduling. #ContentOperations #EditorialReview #LinkedInContent",
+  "cta": "Share this checklist with your content reviewer.",
+  "hashtags": [
+    "#ContentOperations",
+    "#EditorialReview",
+    "#LinkedInContent"
+  ],
+  "slides": [
+    {
+      "title": "Draft ≠ ready",
+      "body": "A publishable asset needs an editorial review, final file, caption and scheduled slot."
+    },
+    {
+      "title": "1. Source accuracy",
+      "body": "Check names, dates, product descriptions and factual statements against the original."
+    },
+    {
+      "title": "2. Hook + context",
+      "body": "Make sure the opening accurately represents what the post delivers."
+    },
+    {
+      "title": "3. Platform + readability",
+      "body": "Check format, aspect ratio, length, captions and legible text."
+    },
+    {
+      "title": "4. Rights + tracking",
+      "body": "Confirm permissions, tracking link and one primary metric before marking ready."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source article lists source accuracy, hook accuracy, readability, rights, tracking and scheduling as review checks."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-14"
+}

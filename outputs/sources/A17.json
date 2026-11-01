@@ -1,0 +1,27 @@
+{
+  "asset_id": "A17",
+  "platform": "LinkedIn",
+  "format": "Graphic",
+  "content_pillar": "Editorial repurposing",
+  "hook": "A strong derivative has a traceable source.",
+  "caption": "Make content traceable. Record the original section, key idea, supporting context and intended format. A clear source trail helps reviewers protect the meaning of the original. #ContentTraceability #EditorialWorkflow #CreatorBusiness",
+  "cta": "Build a source map before your next repurposing batch.",
+  "hashtags": [
+    "#ContentTraceability",
+    "#EditorialWorkflow",
+    "#CreatorBusiness"
+  ],
+  "slides": [
+    {
+      "title": "Timestamp → Idea → Context → Format",
+      "body": "Four fields make a derivative easier to review and trace back to its original source."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "A source map can record timestamp or section, key idea, supporting context and potential format."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-18"
+}

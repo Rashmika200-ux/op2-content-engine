@@ -1,0 +1,40 @@
+{
+  "asset_id": "A02",
+  "platform": "YouTube Shorts",
+  "format": "Short video",
+  "content_pillar": "Audience-first planning",
+  "hook": "Choose the audience before you choose the format.",
+  "caption": "A format-first plan can miss the point. Start with who needs the idea, what they are trying to understand and what action would help. Then decide whether a short video, carousel or deeper post makes the idea easiest to use. #ContentStrategy #YouTubeShorts #CreatorTips",
+  "cta": "Comment with the audience you create for.",
+  "hashtags": [
+    "#ContentStrategy",
+    "#YouTubeShorts",
+    "#CreatorTips"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "WHO IS THIS FOR?",
+      "narration": "Before you choose a format, decide exactly who needs this idea."
+    },
+    {
+      "on_screen_text": "WHAT DO THEY NEED?",
+      "narration": "Name the question, problem or decision your content will help with."
+    },
+    {
+      "on_screen_text": "THEN PICK THE FORMAT",
+      "narration": "Use video for a quick demonstration, a carousel for steps or a post for deeper reasoning."
+    },
+    {
+      "on_screen_text": "FORMAT FOLLOWS PURPOSE",
+      "narration": "Choose the audience first. Let the format serve the message."
+    }
+  ],
+  "source_claims": [
+    "The source article recommends writing a central promise before editing.",
+    "Different platforms and formats need adapted presentations."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-03"
+}

@@ -1,0 +1,23 @@
+{
+  "asset_id": "A27",
+  "platform": "LinkedIn",
+  "format": "Text post",
+  "content_pillar": "Responsible creator workflow",
+  "hook": "Rights checks belong inside the workflow, not at the end.",
+  "caption": "Repurposing often brings footage, photographs, music, fonts, logos and voices into a new context. Before using any of them, check that you own the material, have permission or can lawfully license it.\n\nAlso review names, dates, product descriptions and factual statements against the original source. If AI-generated media is used, check whether the destination requires a label.\n\nA repeatable workflow should make these checks visible. A blank rights field is not a green light to publish.",
+  "cta": "Add a rights-status check to every asset before scheduling.",
+  "hashtags": [
+    "#ContentRights",
+    "#CreatorSafety",
+    "#ContentWorkflow"
+  ],
+  "slides": [],
+  "video_script": [],
+  "source_claims": [
+    "Rights checks apply to footage, photographs, music, fonts, logos and another person's voice.",
+    "AI-generated media should be labelled where the destination requires it."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-28"
+}

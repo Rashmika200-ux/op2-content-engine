@@ -1,0 +1,27 @@
+{
+  "asset_id": "A16",
+  "platform": "Instagram",
+  "format": "Graphic",
+  "content_pillar": "Audience-first planning",
+  "hook": "Choose the audience before you choose the format.",
+  "caption": "A useful content plan starts with a person and a problem. Decide who needs the idea and what they should take away. Then choose the format that makes it easiest to understand. #AudienceFirst #ContentStrategy #CreatorTips",
+  "cta": "Save this reminder for your next planning session.",
+  "hashtags": [
+    "#AudienceFirst",
+    "#ContentStrategy",
+    "#CreatorTips"
+  ],
+  "slides": [
+    {
+      "title": "Choose the audience before you choose the format.",
+      "body": "Start with who needs the idea, what they need to understand and what useful action comes next."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source article recommends identifying audience, central promise and next action before choosing formats."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-17"
+}

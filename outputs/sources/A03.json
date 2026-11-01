@@ -1,0 +1,40 @@
+{
+  "asset_id": "A03",
+  "platform": "YouTube Shorts",
+  "format": "Short video",
+  "content_pillar": "Editorial repurposing",
+  "hook": "A clip is not useful just because it sounds dramatic.",
+  "caption": "A strong excerpt must make sense on its own. When reviewing a recording, look for a clear explanation, useful example, practical step, misconception or concise summary. Keep the surrounding context so you do not turn an example into a universal rule. #VideoEditing #ContentRepurposing #YouTubeCreators",
+  "cta": "Save this before your next clip-selection session.",
+  "hashtags": [
+    "#VideoEditing",
+    "#ContentRepurposing",
+    "#YouTubeCreators"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "DRAMA IS NOT THE CRITERION",
+      "narration": "A dramatic sentence can still be a confusing clip."
+    },
+    {
+      "on_screen_text": "LOOK FOR A COMPLETE IDEA",
+      "narration": "Choose a clear explanation, useful example, practical step or answer."
+    },
+    {
+      "on_screen_text": "KEEP THE CONTEXT",
+      "narration": "Check what came before and after the moment. Was it an example or a general claim?"
+    },
+    {
+      "on_screen_text": "MAKE IT STAND ALONE",
+      "narration": "A viewer should understand the clip without watching the full episode."
+    }
+  ],
+  "source_claims": [
+    "A selected moment should make sense without the full episode.",
+    "Context prevents opinions or examples from being misrepresented."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-04"
+}

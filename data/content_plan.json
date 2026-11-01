@@ -1,0 +1,1014 @@
+{
+  "assets": [
+    {
+      "asset_id": "A01",
+      "platform": "Instagram",
+      "format": "Short video",
+      "content_pillar": "Editorial repurposing",
+      "hook": "One 20-minute recording can give you five different content angles.",
+      "caption": "Before planning another recording, revisit one you already made. A useful podcast episode can contain a short clip, a carousel lesson, a LinkedIn insight, a quote and a newsletter idea. The key is to extract ideas with context, then adapt each one for its audience. Repurposing is editorial work, not copy-paste. #ContentRepurposing #CreatorWorkflow #InstagramReels",
+      "cta": "Save this five-format checklist for your next recording.",
+      "hashtags": [
+        "#ContentRepurposing",
+        "#CreatorWorkflow",
+        "#InstagramReels"
+      ],
+      "slides": [],
+      "video_script": [
+        {
+          "on_screen_text": "ONE RECORDING. FIVE FORMATS.",
+          "narration": "Before you record something new, look at what you have already made."
+        },
+        {
+          "on_screen_text": "1. FIND THE IDEA",
+          "narration": "Review the episode and mark a useful explanation, example or question."
+        },
+        {
+          "on_screen_text": "2. MATCH THE FORMAT",
+          "narration": "Turn one moment into a short video, then adapt another insight into a carousel or post."
+        },
+        {
+          "on_screen_text": "3. REVIEW THE CONTEXT",
+          "narration": "Check every version against the original so the meaning stays accurate."
+        },
+        {
+          "on_screen_text": "REUSE THE IDEA, NOT THE SAME POST",
+          "narration": "One recording. Multiple useful ideas. Less repetitive work."
+        }
+      ],
+      "source_claims": [
+        "A long-form source can contain multiple useful ideas.",
+        "Derivative assets should be adapted to each platform.",
+        "Human review should preserve context and accuracy."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-02"
+    },
+    {
+      "asset_id": "A02",
+      "platform": "YouTube Shorts",
+      "format": "Short video",
+      "content_pillar": "Audience-first planning",
+      "hook": "Choose the audience before you choose the format.",
+      "caption": "A format-first plan can miss the point. Start with who needs the idea, what they are trying to understand and what action would help. Then decide whether a short video, carousel or deeper post makes the idea easiest to use. #ContentStrategy #YouTubeShorts #CreatorTips",
+      "cta": "Comment with the audience you create for.",
+      "hashtags": [
+        "#ContentStrategy",
+        "#YouTubeShorts",
+        "#CreatorTips"
+      ],
+      "slides": [],
+      "video_script": [
+        {
+          "on_screen_text": "WHO IS THIS FOR?",
+          "narration": "Before you choose a format, decide exactly who needs this idea."
+        },
+        {
+          "on_screen_text": "WHAT DO THEY NEED?",
+          "narration": "Name the question, problem or decision your content will help with."
+        },
+        {
+          "on_screen_text": "THEN PICK THE FORMAT",
+          "narration": "Use video for a quick demonstration, a carousel for steps or a post for deeper reasoning."
+        },
+        {
+          "on_screen_text": "FORMAT FOLLOWS PURPOSE",
+          "narration": "Choose the audience first. Let the format serve the message."
+        }
+      ],
+      "source_claims": [
+        "The source article recommends writing a central promise before editing.",
+        "Different platforms and formats need adapted presentations."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-03"
+    },
+    {
+      "asset_id": "A03",
+      "platform": "YouTube Shorts",
+      "format": "Short video",
+      "content_pillar": "Editorial repurposing",
+      "hook": "A clip is not useful just because it sounds dramatic.",
+      "caption": "A strong excerpt must make sense on its own. When reviewing a recording, look for a clear explanation, useful example, practical step, misconception or concise summary. Keep the surrounding context so you do not turn an example into a universal rule. #VideoEditing #ContentRepurposing #YouTubeCreators",
+      "cta": "Save this before your next clip-selection session.",
+      "hashtags": [
+        "#VideoEditing",
+        "#ContentRepurposing",
+        "#YouTubeCreators"
+      ],
+      "slides": [],
+      "video_script": [
+        {
+          "on_screen_text": "DRAMA IS NOT THE CRITERION",
+          "narration": "A dramatic sentence can still be a confusing clip."
+        },
+        {
+          "on_screen_text": "LOOK FOR A COMPLETE IDEA",
+          "narration": "Choose a clear explanation, useful example, practical step or answer."
+        },
+        {
+          "on_screen_text": "KEEP THE CONTEXT",
+          "narration": "Check what came before and after the moment. Was it an example or a general claim?"
+        },
+        {
+          "on_screen_text": "MAKE IT STAND ALONE",
+          "narration": "A viewer should understand the clip without watching the full episode."
+        }
+      ],
+      "source_claims": [
+        "A selected moment should make sense without the full episode.",
+        "Context prevents opinions or examples from being misrepresented."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-04"
+    },
+    {
+      "asset_id": "A04",
+      "platform": "Instagram",
+      "format": "Short video",
+      "content_pillar": "Platform-native storytelling",
+      "hook": "Stop copying the same clip everywhere. Adapt the idea instead.",
+      "caption": "One source can support several posts, but each version should do a different job. A short video needs one clear takeaway. A carousel can teach a sequence. A LinkedIn post can explain the reasoning. Reuse the idea; redesign the experience. #SocialMediaStrategy #ContentRepurposing #ReelsTips",
+      "cta": "Share this with someone planning a multi-platform week.",
+      "hashtags": [
+        "#SocialMediaStrategy",
+        "#ContentRepurposing",
+        "#ReelsTips"
+      ],
+      "slides": [],
+      "video_script": [
+        {
+          "on_screen_text": "DON'T COPY-PASTE",
+          "narration": "One source does not mean one identical post everywhere."
+        },
+        {
+          "on_screen_text": "VIDEO: ONE TAKEAWAY",
+          "narration": "Give a short video one idea and a quick opening."
+        },
+        {
+          "on_screen_text": "CAROUSEL: A SEQUENCE",
+          "narration": "Break a process into steps, with one job per slide."
+        },
+        {
+          "on_screen_text": "LINKEDIN: THE REASONING",
+          "narration": "Explain why the recommendation matters and invite discussion."
+        },
+        {
+          "on_screen_text": "SAME IDEA. DIFFERENT EXPERIENCE.",
+          "narration": "Adapt the message to the way each audience consumes it."
+        }
+      ],
+      "source_claims": [
+        "Short videos, carousels and LinkedIn posts serve different presentation needs.",
+        "Each derivative should be useful independently."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-05"
+    },
+    {
+      "asset_id": "A05",
+      "platform": "LinkedIn",
+      "format": "Short video",
+      "content_pillar": "Responsible creator workflow",
+      "hook": "A source map can stop your content from losing its context.",
+      "caption": "Before turning a recording into posts, create a simple source map: timestamp or section, key idea, supporting context and potential format. It makes every derivative easier to trace to the original and helps reviewers check meaning before publishing. #ContentOperations #CreatorWorkflow #ContentStrategy",
+      "cta": "Save this four-field source-map method.",
+      "hashtags": [
+        "#ContentOperations",
+        "#CreatorWorkflow",
+        "#ContentStrategy"
+      ],
+      "slides": [],
+      "video_script": [
+        {
+          "on_screen_text": "CAN YOU TRACE THIS POST?",
+          "narration": "Every derivative should lead back to its original source."
+        },
+        {
+          "on_screen_text": "FIELD 1: TIMESTAMP",
+          "narration": "Record the moment or section where the idea appears."
+        },
+        {
+          "on_screen_text": "FIELD 2: KEY IDEA + CONTEXT",
+          "narration": "Write the takeaway and the surrounding explanation."
+        },
+        {
+          "on_screen_text": "FIELD 3: FORMAT",
+          "narration": "Note whether it could become a clip, carousel or post."
+        },
+        {
+          "on_screen_text": "TRACE BEFORE YOU PUBLISH",
+          "narration": "A source map makes context checks practical."
+        }
+      ],
+      "source_claims": [
+        "A source map can record timestamp, key idea, supporting context and potential format.",
+        "Traceability helps reduce out-of-context derivatives."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-06"
+    },
+    {
+      "asset_id": "A06",
+      "platform": "Instagram",
+      "format": "Short video",
+      "content_pillar": "Platform-native storytelling",
+      "hook": "Your first two seconds need one clear promise.",
+      "caption": "A short video has little room for a slow introduction. Open with the question, problem or result the viewer will get from the next few seconds. Then keep the narration focused on one idea and use readable on-screen text. #ShortFormVideo #ReelsStrategy #CreatorTips",
+      "cta": "Review your next video hook before editing.",
+      "hashtags": [
+        "#ShortFormVideo",
+        "#ReelsStrategy",
+        "#CreatorTips"
+      ],
+      "slides": [],
+      "video_script": [
+        {
+          "on_screen_text": "SKIP THE LONG INTRO",
+          "narration": "Start with the problem your viewer recognises."
+        },
+        {
+          "on_screen_text": "MAKE ONE PROMISE",
+          "narration": "Tell them what useful idea this video will explain."
+        },
+        {
+          "on_screen_text": "PROVE THE PROMISE",
+          "narration": "Use one example or practical step. Avoid unrelated points."
+        },
+        {
+          "on_screen_text": "END WITH A NEXT STEP",
+          "narration": "Give the viewer one relevant action to take."
+        }
+      ],
+      "source_claims": [
+        "The source article recommends a strong opening for short vertical video.",
+        "Short video should use concise narration and readable on-screen text."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-07"
+    },
+    {
+      "asset_id": "A07",
+      "platform": "YouTube Shorts",
+      "format": "Short video",
+      "content_pillar": "Editorial repurposing",
+      "hook": "The best excerpt may be an explanation, not the loudest moment.",
+      "caption": "When reviewing a long recording, look beyond dramatic sound bites. A practical explanation, clear answer or memorable example can help a viewer more than an isolated reaction. Keep the excerpt complete and preserve its meaning. #PodcastClips #VideoRepurposing #YouTubeShorts",
+      "cta": "What makes you keep watching a useful clip? Share below.",
+      "hashtags": [
+        "#PodcastClips",
+        "#VideoRepurposing",
+        "#YouTubeShorts"
+      ],
+      "slides": [],
+      "video_script": [
+        {
+          "on_screen_text": "LOUD DOESN'T MEAN USEFUL",
+          "narration": "The strongest moment may be a calm, clear explanation."
+        },
+        {
+          "on_screen_text": "FIND THE QUESTION",
+          "narration": "Look for a point where the speaker answers something viewers care about."
+        },
+        {
+          "on_screen_text": "KEEP THE EXAMPLE",
+          "narration": "Include enough context for the example to make sense."
+        },
+        {
+          "on_screen_text": "EDIT FOR CLARITY",
+          "narration": "Trim repetition, not the meaning."
+        }
+      ],
+      "source_claims": [
+        "Useful moments include clear explanations, practical steps and strong questions.",
+        "A selected moment should retain supporting context."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-08"
+    },
+    {
+      "asset_id": "A08",
+      "platform": "Instagram",
+      "format": "Short video",
+      "content_pillar": "Responsible creator workflow",
+      "hook": "Before scheduling, run this five-point editorial check.",
+      "caption": "Check the source meaning, names and dates, hook accuracy, readability and rights. Then add a tracking link and choose one metric that fits the format. A draft is not automatically ready just because a file exists. #ContentQuality #CreatorWorkflow #SocialMediaTips",
+      "cta": "Save this pre-scheduling checklist.",
+      "hashtags": [
+        "#ContentQuality",
+        "#CreatorWorkflow",
+        "#SocialMediaTips"
+      ],
+      "slides": [],
+      "video_script": [
+        {
+          "on_screen_text": "BEFORE YOU SCHEDULE...",
+          "narration": "Pause for a quick editorial check."
+        },
+        {
+          "on_screen_text": "CHECK THE SOURCE",
+          "narration": "Does the post preserve the original meaning and context?"
+        },
+        {
+          "on_screen_text": "CHECK THE ASSET",
+          "narration": "Is the hook accurate and the text readable?"
+        },
+        {
+          "on_screen_text": "CHECK RIGHTS + TRACKING",
+          "narration": "Confirm permissions, link and one relevant metric."
+        },
+        {
+          "on_screen_text": "THEN MARK IT READY",
+          "narration": "Keep the review status visible until every check passes."
+        }
+      ],
+      "source_claims": [
+        "Derivative assets should be checked against the original source.",
+        "Rights should be checked for footage, images, music, fonts, logos and voices.",
+        "Each asset should have a tracking link and primary metric."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-09"
+    },
+    {
+      "asset_id": "A09",
+      "platform": "LinkedIn",
+      "format": "Short video",
+      "content_pillar": "Measurement and consistency",
+      "hook": "Choose the metric that matches the job of the post.",
+      "caption": "Do not use one number to judge every format. A video might be reviewed through average watch time or completion rate. A carousel might be reviewed through saves. A LinkedIn post might be reviewed through relevant comments or link clicks. Select the metric before publishing, then record the actual result afterward. #ContentMeasurement #SocialMediaStrategy #CreatorBusiness",
+      "cta": "What metric best reflects value for your audience?",
+      "hashtags": [
+        "#ContentMeasurement",
+        "#SocialMediaStrategy",
+        "#CreatorBusiness"
+      ],
+      "slides": [],
+      "video_script": [
+        {
+          "on_screen_text": "ONE METRIC DOESN'T FIT ALL",
+          "narration": "Choose a measure that reflects what the asset is meant to do."
+        },
+        {
+          "on_screen_text": "VIDEO",
+          "narration": "Consider average watch time or completion rate."
+        },
+        {
+          "on_screen_text": "CAROUSEL",
+          "narration": "Consider saves as one signal of usefulness."
+        },
+        {
+          "on_screen_text": "LINKEDIN POST",
+          "narration": "Consider relevant comments or link clicks."
+        },
+        {
+          "on_screen_text": "MEASURE AFTER PUBLISHING",
+          "narration": "These are options to track, not promised outcomes."
+        }
+      ],
+      "source_claims": [
+        "The source article suggests watch time or completion rate for video, saves for carousels and relevant comments or link clicks for LinkedIn posts.",
+        "Actual results should be recorded only after publishing and measurement."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-10"
+    },
+    {
+      "asset_id": "A10",
+      "platform": "YouTube Shorts",
+      "format": "Short video",
+      "content_pillar": "Measurement and consistency",
+      "hook": "A weekly content plan starts with a source, not a blank page.",
+      "caption": "At the start of the week, choose one useful recording. Identify its central promise, select moments that stand alone and map each idea to a suitable format. Review the derivatives, prepare the schedule and leave room for a smaller, stronger batch if the source has limited depth. #WeeklyPlanning #ContentCalendar #YouTubeShorts",
+      "cta": "Try a 15-minute source review before planning your next week.",
+      "hashtags": [
+        "#WeeklyPlanning",
+        "#ContentCalendar",
+        "#YouTubeShorts"
+      ],
+      "slides": [],
+      "video_script": [
+        {
+          "on_screen_text": "START WITH ONE SOURCE",
+          "narration": "Choose a recording that teaches or explains something useful."
+        },
+        {
+          "on_screen_text": "WRITE THE CENTRAL PROMISE",
+          "narration": "What should the audience understand or be able to do?"
+        },
+        {
+          "on_screen_text": "MARK STANDALONE MOMENTS",
+          "narration": "Find explanations, steps, questions and examples."
+        },
+        {
+          "on_screen_text": "MATCH FORMATS + REVIEW",
+          "narration": "Adapt each idea and check it against the source."
+        },
+        {
+          "on_screen_text": "PLAN A USEFUL WEEK",
+          "narration": "Quality and relevance matter more than filling every slot."
+        }
+      ],
+      "source_claims": [
+        "A weekly map can use one source to plan varied content across days.",
+        "A smaller, stronger batch is better than a larger batch of filler."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-11"
+    },
+    {
+      "asset_id": "A11",
+      "platform": "Instagram",
+      "format": "Carousel",
+      "content_pillar": "Editorial repurposing",
+      "hook": "Turn one long-form recording into a content source map.",
+      "caption": "Before you start cutting clips, map the ideas inside the recording. This four-field template keeps each derivative connected to its source and gives your editor enough context to review it. #ContentWorkflow #PodcastRepurposing #InstagramCarousel",
+      "cta": "Save this template and use it on your next recording.",
+      "hashtags": [
+        "#ContentWorkflow",
+        "#PodcastRepurposing",
+        "#InstagramCarousel"
+      ],
+      "slides": [
+        {
+          "title": "Start with the source",
+          "body": "Choose one podcast, tutorial, webinar or walkthrough with a clear subject."
+        },
+        {
+          "title": "1. Timestamp or section",
+          "body": "Record exactly where the useful moment appears in the original."
+        },
+        {
+          "title": "2. Key idea",
+          "body": "Summarise the point in one sentence. Keep it faithful to the speaker."
+        },
+        {
+          "title": "3. Supporting context",
+          "body": "Note what the audience needs to understand the point accurately."
+        },
+        {
+          "title": "4. Potential format",
+          "body": "Choose a clip, carousel, LinkedIn post or another format that suits the idea."
+        }
+      ],
+      "video_script": [],
+      "source_claims": [
+        "The source map contains timestamp or section, key idea, supporting context and potential format."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-12"
+    },
+    {
+      "asset_id": "A12",
+      "platform": "Instagram",
+      "format": "Carousel",
+      "content_pillar": "Audience-first planning",
+      "hook": "Five questions to answer before choosing a content format.",
+      "caption": "A format-first workflow can produce content that looks polished but misses the audience's real need. Start with these five questions, then choose the format that makes the idea easiest to understand. #ContentPlanning #AudienceFirst #CreatorTips",
+      "cta": "Save this five-question planning sequence.",
+      "hashtags": [
+        "#ContentPlanning",
+        "#AudienceFirst",
+        "#CreatorTips"
+      ],
+      "slides": [
+        {
+          "title": "Before you choose a format...",
+          "body": "Start with the audience and the useful outcome, not the platform trend."
+        },
+        {
+          "title": "1. Who needs this?",
+          "body": "Name the audience clearly: first-time viewer, returning subscriber, editor or learner."
+        },
+        {
+          "title": "2. What are they asking?",
+          "body": "Write the question, problem or decision the content should help with."
+        },
+        {
+          "title": "3. What should they take away?",
+          "body": "Define one central promise and one useful next action."
+        },
+        {
+          "title": "4. Which format helps most?",
+          "body": "Use video for a quick idea, carousel for steps or a post for deeper reasoning."
+        }
+      ],
+      "video_script": [],
+      "source_claims": [
+        "The source recommends defining the audience and central promise before choosing formats.",
+        "Different formats should be selected to make the idea easier to understand."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-13"
+    },
+    {
+      "asset_id": "A13",
+      "platform": "LinkedIn",
+      "format": "Carousel",
+      "content_pillar": "Responsible creator workflow",
+      "hook": "The five checks between a draft and a ready-to-publish asset.",
+      "caption": "A draft is not ready just because it exists. Use this review sequence to protect accuracy, platform fit, rights and measurement before scheduling. #ContentOperations #EditorialReview #LinkedInContent",
+      "cta": "Share this checklist with your content reviewer.",
+      "hashtags": [
+        "#ContentOperations",
+        "#EditorialReview",
+        "#LinkedInContent"
+      ],
+      "slides": [
+        {
+          "title": "Draft ≠ ready",
+          "body": "A publishable asset needs an editorial review, final file, caption and scheduled slot."
+        },
+        {
+          "title": "1. Source accuracy",
+          "body": "Check names, dates, product descriptions and factual statements against the original."
+        },
+        {
+          "title": "2. Hook + context",
+          "body": "Make sure the opening accurately represents what the post delivers."
+        },
+        {
+          "title": "3. Platform + readability",
+          "body": "Check format, aspect ratio, length, captions and legible text."
+        },
+        {
+          "title": "4. Rights + tracking",
+          "body": "Confirm permissions, tracking link and one primary metric before marking ready."
+        }
+      ],
+      "video_script": [],
+      "source_claims": [
+        "The source article lists source accuracy, hook accuracy, readability, rights, tracking and scheduling as review checks."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-14"
+    },
+    {
+      "asset_id": "A14",
+      "platform": "Instagram",
+      "format": "Carousel",
+      "content_pillar": "Platform-native storytelling",
+      "hook": "One idea, three platform-native treatments.",
+      "caption": "Repurposing is not posting the same thing three times. It is shaping one useful idea so each audience gets a complete, relevant experience. #PlatformNative #ContentRepurposing #SocialMediaEducation",
+      "cta": "Which format would you choose for a step-by-step idea?",
+      "hashtags": [
+        "#PlatformNative",
+        "#ContentRepurposing",
+        "#SocialMediaEducation"
+      ],
+      "slides": [
+        {
+          "title": "One idea. Three experiences.",
+          "body": "Start with a useful point from a long-form recording."
+        },
+        {
+          "title": "Short video",
+          "body": "Open with one clear promise, use concise narration and readable on-screen text."
+        },
+        {
+          "title": "Carousel",
+          "body": "Turn the process into steps. Give each slide one job."
+        },
+        {
+          "title": "LinkedIn post",
+          "body": "Explain the reasoning behind the recommendation and invite thoughtful discussion."
+        },
+        {
+          "title": "The editorial rule",
+          "body": "Every version should be useful on its own. Adapt the message, not just the dimensions."
+        }
+      ],
+      "video_script": [],
+      "source_claims": [
+        "Short videos, carousels and LinkedIn posts have different presentation needs.",
+        "Every derivative asset should contribute useful value independently."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-15"
+    },
+    {
+      "asset_id": "A15",
+      "platform": "LinkedIn",
+      "format": "Carousel",
+      "content_pillar": "Measurement and consistency",
+      "hook": "A practical seven-day map for one long-form source.",
+      "caption": "A weekly content map can create variety without inventing a new subject every day. This is an illustrative schedule: adjust the number of posts to the depth and relevance of the source. #ContentCalendar #CreatorWorkflow #ContentStrategy",
+      "cta": "Use this as a starting point for your next weekly plan.",
+      "hashtags": [
+        "#ContentCalendar",
+        "#CreatorWorkflow",
+        "#ContentStrategy"
+      ],
+      "slides": [
+        {
+          "title": "One source, one planned week",
+          "body": "Choose a recording with a clear promise and several useful ideas."
+        },
+        {
+          "title": "Monday + Tuesday",
+          "body": "Introduce the main takeaway with a short video; explain a process with a carousel."
+        },
+        {
+          "title": "Wednesday + Thursday",
+          "body": "Expand one insight in a LinkedIn post; demonstrate an example in a second short video."
+        },
+        {
+          "title": "Friday + Saturday",
+          "body": "Share a useful quote; answer a natural follow-up question with a video or text post."
+        },
+        {
+          "title": "Sunday: recap + review",
+          "body": "Connect the week's ideas, then review what was useful. Do not force weak ideas into the schedule."
+        }
+      ],
+      "video_script": [],
+      "source_claims": [
+        "The source article proposes an illustrative Monday-to-Sunday content map.",
+        "The weekly schedule should be adjusted to source depth, clarity, rights and relevance."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-16"
+    },
+    {
+      "asset_id": "A16",
+      "platform": "Instagram",
+      "format": "Graphic",
+      "content_pillar": "Audience-first planning",
+      "hook": "Choose the audience before you choose the format.",
+      "caption": "A useful content plan starts with a person and a problem. Decide who needs the idea and what they should take away. Then choose the format that makes it easiest to understand. #AudienceFirst #ContentStrategy #CreatorTips",
+      "cta": "Save this reminder for your next planning session.",
+      "hashtags": [
+        "#AudienceFirst",
+        "#ContentStrategy",
+        "#CreatorTips"
+      ],
+      "slides": [
+        {
+          "title": "Choose the audience before you choose the format.",
+          "body": "Start with who needs the idea, what they need to understand and what useful action comes next."
+        }
+      ],
+      "video_script": [],
+      "source_claims": [
+        "The source article recommends identifying audience, central promise and next action before choosing formats."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-17"
+    },
+    {
+      "asset_id": "A17",
+      "platform": "LinkedIn",
+      "format": "Graphic",
+      "content_pillar": "Editorial repurposing",
+      "hook": "A strong derivative has a traceable source.",
+      "caption": "Make content traceable. Record the original section, key idea, supporting context and intended format. A clear source trail helps reviewers protect the meaning of the original. #ContentTraceability #EditorialWorkflow #CreatorBusiness",
+      "cta": "Build a source map before your next repurposing batch.",
+      "hashtags": [
+        "#ContentTraceability",
+        "#EditorialWorkflow",
+        "#CreatorBusiness"
+      ],
+      "slides": [
+        {
+          "title": "Timestamp → Idea → Context → Format",
+          "body": "Four fields make a derivative easier to review and trace back to its original source."
+        }
+      ],
+      "video_script": [],
+      "source_claims": [
+        "A source map can record timestamp or section, key idea, supporting context and potential format."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-18"
+    },
+    {
+      "asset_id": "A18",
+      "platform": "Instagram",
+      "format": "Graphic",
+      "content_pillar": "Editorial repurposing",
+      "hook": "One recording. Multiple useful ideas. Less repetitive work.",
+      "caption": "The value of a recording does not end when the full episode is published. Review it for useful explanations, memorable examples and practical lessons, then adapt each idea for the right audience. #RepurposeContent #CreatorWorkflow #InstagramTips",
+      "cta": "Share this with a creator who has a backlog of recordings.",
+      "hashtags": [
+        "#RepurposeContent",
+        "#CreatorWorkflow",
+        "#InstagramTips"
+      ],
+      "slides": [
+        {
+          "title": "One recording. Multiple useful ideas.",
+          "body": "Extract useful moments, keep their context and adapt them into platform-native content."
+        }
+      ],
+      "video_script": [],
+      "source_claims": [
+        "Long-form recordings can contain explanations, examples and practical lessons for derivative assets."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-19"
+    },
+    {
+      "asset_id": "A19",
+      "platform": "LinkedIn",
+      "format": "Graphic",
+      "content_pillar": "Responsible creator workflow",
+      "hook": "Context is part of accuracy.",
+      "caption": "A sentence can sound like a universal rule when it was only an example in the original conversation. Keep the surrounding context attached to every extracted moment. #ContentAccuracy #EditorialStandards #LinkedInCreators",
+      "cta": "Add context as a required field in your content tracker.",
+      "hashtags": [
+        "#ContentAccuracy",
+        "#EditorialStandards",
+        "#LinkedInCreators"
+      ],
+      "slides": [
+        {
+          "title": "Keep the context with the quote.",
+          "body": "Do not turn an example, opinion or personal experience into a proven universal fact."
+        }
+      ],
+      "video_script": [],
+      "source_claims": [
+        "The source article warns against turning an example or opinion into a proven fact."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-20"
+    },
+    {
+      "asset_id": "A20",
+      "platform": "Instagram",
+      "format": "Graphic",
+      "content_pillar": "Measurement and consistency",
+      "hook": "Measure the job the asset was designed to do.",
+      "caption": "Choose one primary metric before publishing. Video, carousel and text formats can have different measurement priorities. Record actual outcomes only after the post has been published and measured. #ContentMeasurement #SocialMediaMetrics #CreatorTips",
+      "cta": "Choose one metric for your next asset before scheduling it.",
+      "hashtags": [
+        "#ContentMeasurement",
+        "#SocialMediaMetrics",
+        "#CreatorTips"
+      ],
+      "slides": [
+        {
+          "title": "Choose the metric to match the format.",
+          "body": "Video: watch time or completion. Carousel: saves. LinkedIn: relevant comments or link clicks. Measure real results after publishing."
+        }
+      ],
+      "video_script": [],
+      "source_claims": [
+        "The source article suggests different metrics for video, carousel and LinkedIn posts.",
+        "Results must be recorded after the content has been published and measured."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-21"
+    },
+    {
+      "asset_id": "A21",
+      "platform": "LinkedIn",
+      "format": "Text post",
+      "content_pillar": "Editorial repurposing",
+      "hook": "Your recording is not a one-time event. It is a source of ideas.",
+      "caption": "A podcast, tutorial or webinar can take hours to plan and record. Publishing the full episode is one outcome, but it does not have to be the only one.\n\nRevisit the source. Look for a clear explanation, useful example, practical step, misconception or concise answer. Keep the context around each moment. Then decide which format would help someone understand it best.\n\nRepurposing is not about filling every channel with the same clip. It is about helping one strong idea travel in different, useful forms.\n\nThe next time you plan a new recording, review your existing source library first.",
+      "cta": "What useful idea is still buried in your last recording?",
+      "hashtags": [
+        "#ContentRepurposing",
+        "#Podcasting",
+        "#CreatorWorkflow"
+      ],
+      "slides": [],
+      "video_script": [],
+      "source_claims": [
+        "A long-form recording may contain multiple useful explanations, examples and lessons.",
+        "Repurposing should adapt ideas rather than copy the same clip everywhere."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-22"
+    },
+    {
+      "asset_id": "A22",
+      "platform": "LinkedIn",
+      "format": "Text post",
+      "content_pillar": "Audience-first planning",
+      "hook": "Format-first planning can hide the real question: who is this for?",
+      "caption": "It is tempting to begin with a format: a Reel, a carousel, a LinkedIn post. But the format cannot rescue an unclear idea.\n\nTry reversing the sequence:\n\n1. Name the audience.\n2. Write the question or problem they care about.\n3. State the one useful takeaway.\n4. Choose the format that makes that takeaway easiest to understand.\n\nA short video can explain one quick point. A carousel can walk through a sequence. A LinkedIn post can develop the reasoning.\n\nThe message should decide the format, not the other way around.",
+      "cta": "Which question do you ask before choosing a format?",
+      "hashtags": [
+        "#AudienceFirst",
+        "#ContentPlanning",
+        "#SocialMediaStrategy"
+      ],
+      "slides": [],
+      "video_script": [],
+      "source_claims": [
+        "The source article describes different presentation roles for video, carousel and LinkedIn formats.",
+        "The central promise can act as an editorial filter."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-23"
+    },
+    {
+      "asset_id": "A23",
+      "platform": "LinkedIn",
+      "format": "Text post",
+      "content_pillar": "Editorial repurposing",
+      "hook": "A useful clip needs enough context to stand on its own.",
+      "caption": "When selecting moments from a recording, drama is an easy shortcut. It is not always the most useful choice.\n\nLook for a moment that contains a clear explanation, practical step, answer, misconception or example. Then review the surrounding conversation. Was the speaker making a general point, sharing an opinion or illustrating one specific case?\n\nA clip should make sense to someone who has not watched the full episode. That does not mean stripping away nuance. It means editing carefully enough that the original meaning survives.\n\nContext is not extra. It is part of the asset.",
+      "cta": "What is your test for a standalone clip?",
+      "hashtags": [
+        "#VideoRepurposing",
+        "#PodcastClips",
+        "#ContentQuality"
+      ],
+      "slides": [],
+      "video_script": [],
+      "source_claims": [
+        "A good standalone moment may be a clear explanation, practical step, misconception, useful example, strong question or concise summary.",
+        "Context is needed to preserve the speaker's intended meaning."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-24"
+    },
+    {
+      "asset_id": "A24",
+      "platform": "LinkedIn",
+      "format": "Text post",
+      "content_pillar": "Platform-native storytelling",
+      "hook": "Repurposing is adaptation, not duplication.",
+      "caption": "One useful idea can travel across platforms, but it should not arrive in exactly the same form everywhere.\n\nA short video needs one focused idea, a clear opening and concise narration. A carousel can turn a process into steps. A LinkedIn post can explain why a recommendation matters and invite discussion.\n\nThe test is simple: if someone sees only this version, can they understand and use it without searching for the original?\n\nIf not, the adaptation is incomplete.",
+      "cta": "Pick one idea and write down how you would adapt it for two platforms.",
+      "hashtags": [
+        "#PlatformNative",
+        "#ContentRepurposing",
+        "#ContentStrategy"
+      ],
+      "slides": [],
+      "video_script": [],
+      "source_claims": [
+        "Each format should contribute useful value independently.",
+        "Different formats require different presentation and levels of explanation."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-25"
+    },
+    {
+      "asset_id": "A25",
+      "platform": "LinkedIn",
+      "format": "Text post",
+      "content_pillar": "Responsible creator workflow",
+      "hook": "Keep an editorial trail for every derivative asset.",
+      "caption": "A content tracker should do more than record what is scheduled. It should make the source and review process visible.\n\nFor each asset, record the original source, extracted idea, supporting context, target audience, platform, format, hook, caption, CTA, tracking link, editable file, final file, scheduled date, rights status and review status.\n\nThat trail lets a reviewer move from a published post back to the passage that supports it. It also makes revisions less mysterious.\n\nAutomation should make the work easier to inspect, not harder to explain.",
+      "cta": "Add source and review fields to your content tracker.",
+      "hashtags": [
+        "#ContentOperations",
+        "#EditorialWorkflow",
+        "#MarketingSystems"
+      ],
+      "slides": [],
+      "video_script": [],
+      "source_claims": [
+        "The source article lists source, idea, audience, platform, format, copy, link, files, date, rights and review fields for a tracker.",
+        "A reviewer should be able to trace an asset to its original source and working file."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-26"
+    },
+    {
+      "asset_id": "A26",
+      "platform": "LinkedIn",
+      "format": "Text post",
+      "content_pillar": "Measurement and consistency",
+      "hook": "Choose the metric before you publish, not after the numbers arrive.",
+      "caption": "A measurement plan starts with the purpose of the asset.\n\nFor a video, average watch time or completion rate may help you understand whether the idea held attention. For a carousel, saves can be one signal that the steps were useful. For a LinkedIn post, relevant comments or link clicks may be more informative.\n\nThese are measurement options, not promised outcomes. Record the actual result only after publishing, and interpret it in the context of the audience and the asset's purpose.\n\nA metric is useful when it helps you make a better next decision.",
+      "cta": "Write the purpose and primary metric beside your next scheduled post.",
+      "hashtags": [
+        "#ContentMeasurement",
+        "#LinkedInMarketing",
+        "#CreatorGrowth"
+      ],
+      "slides": [],
+      "video_script": [],
+      "source_claims": [
+        "The source article suggests watch time or completion for video, saves for carousels and relevant comments or link clicks for LinkedIn.",
+        "Actual results should be recorded only after publishing and measurement."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-27"
+    },
+    {
+      "asset_id": "A27",
+      "platform": "LinkedIn",
+      "format": "Text post",
+      "content_pillar": "Responsible creator workflow",
+      "hook": "Rights checks belong inside the workflow, not at the end.",
+      "caption": "Repurposing often brings footage, photographs, music, fonts, logos and voices into a new context. Before using any of them, check that you own the material, have permission or can lawfully license it.\n\nAlso review names, dates, product descriptions and factual statements against the original source. If AI-generated media is used, check whether the destination requires a label.\n\nA repeatable workflow should make these checks visible. A blank rights field is not a green light to publish.",
+      "cta": "Add a rights-status check to every asset before scheduling.",
+      "hashtags": [
+        "#ContentRights",
+        "#CreatorSafety",
+        "#ContentWorkflow"
+      ],
+      "slides": [],
+      "video_script": [],
+      "source_claims": [
+        "Rights checks apply to footage, photographs, music, fonts, logos and another person's voice.",
+        "AI-generated media should be labelled where the destination requires it."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-28"
+    },
+    {
+      "asset_id": "A28",
+      "platform": "LinkedIn",
+      "format": "Text post",
+      "content_pillar": "Editorial repurposing",
+      "hook": "A smaller batch of strong ideas beats a week of forced filler.",
+      "caption": "One source does not automatically contain thirty good posts.\n\nThe useful output depends on the depth, clarity, rights and relevance of the original material. If a recording contains one strong idea, forcing it into many formats can make every version repetitive.\n\nReview the source honestly. Keep the moments that stand alone. Drop the ones that need too much missing context. A smaller, stronger batch is better than a larger batch of filler.\n\nConsistency matters, but usefulness is the standard.",
+      "cta": "Review your source for depth before committing to a publishing schedule.",
+      "hashtags": [
+        "#ContentQuality",
+        "#EditorialStrategy",
+        "#CreatorWorkflow"
+      ],
+      "slides": [],
+      "video_script": [],
+      "source_claims": [
+        "The source article says output quality and quantity depend on source depth, clarity, rights and relevance.",
+        "A smaller, stronger batch is better than a larger batch of filler."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-29"
+    },
+    {
+      "asset_id": "A29",
+      "platform": "LinkedIn",
+      "format": "Text post",
+      "content_pillar": "Measurement and consistency",
+      "hook": "A weekly content map should leave room for the source to be honest.",
+      "caption": "A Monday video, Tuesday carousel and Wednesday LinkedIn post can create a useful rhythm. But a calendar should be a planning tool, not a demand to publish something regardless of quality.\n\nChoose a source with a clear purpose. Map the strongest ideas. Match each one to a format. Review every derivative. Then adjust the schedule to the material you actually have.\n\nIf the source does not support a Saturday post, do not invent one to fill the slot.\n\nA good calendar creates consistency without sacrificing editorial judgement.",
+      "cta": "Build your next calendar around source ideas, not empty dates.",
+      "hashtags": [
+        "#ContentCalendar",
+        "#EditorialPlanning",
+        "#CreatorBusiness"
+      ],
+      "slides": [],
+      "video_script": [],
+      "source_claims": [
+        "The source article offers a sample Monday-to-Sunday content map.",
+        "The content schedule should be adjusted to source quality and depth."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-11-30"
+    },
+    {
+      "asset_id": "A30",
+      "platform": "LinkedIn",
+      "format": "Text post",
+      "content_pillar": "Measurement and consistency",
+      "hook": "Automation should remove repetition without hiding judgement.",
+      "caption": "A repeatable content workflow can flag missing captions, empty calls to action, duplicate hooks, unsupported claims and incomplete rights checks. It can keep editable sources and final files together, too.\n\nBut automation should not silently overwrite an earlier asset or mark a draft ready just because a file exists. A useful system reports what it created, how long the run took and which items still need human attention.\n\nThe goal is not to remove editorial judgement. It is to make good judgement easier to apply consistently.",
+      "cta": "What is one repetitive content task you would automate while keeping human review?",
+      "hashtags": [
+        "#MarketingAutomation",
+        "#ContentOperations",
+        "#HumanInTheLoop"
+      ],
+      "slides": [],
+      "video_script": [],
+      "source_claims": [
+        "The source article says an engine should flag missing captions, empty CTAs, duplicate hooks, unsupported claims and missing rights checks.",
+        "Automation should keep uncertainty visible and report runtime and items needing human attention."
+      ],
+      "rights_checked": false,
+      "ai_label_needed": false,
+      "scheduled_date": "2026-12-01"
+    }
+  ]
+}

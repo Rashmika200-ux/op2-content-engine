@@ -1,0 +1,28 @@
+{
+  "asset_id": "A20",
+  "platform": "Instagram",
+  "format": "Graphic",
+  "content_pillar": "Measurement and consistency",
+  "hook": "Measure the job the asset was designed to do.",
+  "caption": "Choose one primary metric before publishing. Video, carousel and text formats can have different measurement priorities. Record actual outcomes only after the post has been published and measured. #ContentMeasurement #SocialMediaMetrics #CreatorTips",
+  "cta": "Choose one metric for your next asset before scheduling it.",
+  "hashtags": [
+    "#ContentMeasurement",
+    "#SocialMediaMetrics",
+    "#CreatorTips"
+  ],
+  "slides": [
+    {
+      "title": "Choose the metric to match the format.",
+      "body": "Video: watch time or completion. Carousel: saves. LinkedIn: relevant comments or link clicks. Measure real results after publishing."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source article suggests different metrics for video, carousel and LinkedIn posts.",
+    "Results must be recorded after the content has been published and measured."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-21"
+}

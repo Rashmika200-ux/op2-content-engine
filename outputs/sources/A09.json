@@ -1,0 +1,44 @@
+{
+  "asset_id": "A09",
+  "platform": "LinkedIn",
+  "format": "Short video",
+  "content_pillar": "Measurement and consistency",
+  "hook": "Choose the metric that matches the job of the post.",
+  "caption": "Do not use one number to judge every format. A video might be reviewed through average watch time or completion rate. A carousel might be reviewed through saves. A LinkedIn post might be reviewed through relevant comments or link clicks. Select the metric before publishing, then record the actual result afterward. #ContentMeasurement #SocialMediaStrategy #CreatorBusiness",
+  "cta": "What metric best reflects value for your audience?",
+  "hashtags": [
+    "#ContentMeasurement",
+    "#SocialMediaStrategy",
+    "#CreatorBusiness"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "ONE METRIC DOESN'T FIT ALL",
+      "narration": "Choose a measure that reflects what the asset is meant to do."
+    },
+    {
+      "on_screen_text": "VIDEO",
+      "narration": "Consider average watch time or completion rate."
+    },
+    {
+      "on_screen_text": "CAROUSEL",
+      "narration": "Consider saves as one signal of usefulness."
+    },
+    {
+      "on_screen_text": "LINKEDIN POST",
+      "narration": "Consider relevant comments or link clicks."
+    },
+    {
+      "on_screen_text": "MEASURE AFTER PUBLISHING",
+      "narration": "These are options to track, not promised outcomes."
+    }
+  ],
+  "source_claims": [
+    "The source article suggests watch time or completion rate for video, saves for carousels and relevant comments or link clicks for LinkedIn posts.",
+    "Actual results should be recorded only after publishing and measurement."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-10"
+}

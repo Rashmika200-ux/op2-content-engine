@@ -1,0 +1,12 @@
+Keep an editorial trail for every derivative asset.
+
+A content tracker should do more than record what is scheduled. It should make the source and review process visible.
+
+For each asset, record the original source, extracted idea, supporting context, target audience, platform, format, hook, caption, CTA, tracking link, editable file, final file, scheduled date, rights status and review status.
+
+That trail lets a reviewer move from a published post back to the passage that supports it. It also makes revisions less mysterious.
+
+Automation should make the work easier to inspect, not harder to explain.
+
+Add source and review fields to your content tracker.
+#ContentOperations #EditorialWorkflow #MarketingSystems

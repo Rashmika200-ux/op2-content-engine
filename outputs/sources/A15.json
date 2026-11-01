@@ -1,0 +1,44 @@
+{
+  "asset_id": "A15",
+  "platform": "LinkedIn",
+  "format": "Carousel",
+  "content_pillar": "Measurement and consistency",
+  "hook": "A practical seven-day map for one long-form source.",
+  "caption": "A weekly content map can create variety without inventing a new subject every day. This is an illustrative schedule: adjust the number of posts to the depth and relevance of the source. #ContentCalendar #CreatorWorkflow #ContentStrategy",
+  "cta": "Use this as a starting point for your next weekly plan.",
+  "hashtags": [
+    "#ContentCalendar",
+    "#CreatorWorkflow",
+    "#ContentStrategy"
+  ],
+  "slides": [
+    {
+      "title": "One source, one planned week",
+      "body": "Choose a recording with a clear promise and several useful ideas."
+    },
+    {
+      "title": "Monday + Tuesday",
+      "body": "Introduce the main takeaway with a short video; explain a process with a carousel."
+    },
+    {
+      "title": "Wednesday + Thursday",
+      "body": "Expand one insight in a LinkedIn post; demonstrate an example in a second short video."
+    },
+    {
+      "title": "Friday + Saturday",
+      "body": "Share a useful quote; answer a natural follow-up question with a video or text post."
+    },
+    {
+      "title": "Sunday: recap + review",
+      "body": "Connect the week's ideas, then review what was useful. Do not force weak ideas into the schedule."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source article proposes an illustrative Monday-to-Sunday content map.",
+    "The weekly schedule should be adjusted to source depth, clarity, rights and relevance."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-16"
+}

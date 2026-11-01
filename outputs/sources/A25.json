@@ -1,0 +1,23 @@
+{
+  "asset_id": "A25",
+  "platform": "LinkedIn",
+  "format": "Text post",
+  "content_pillar": "Responsible creator workflow",
+  "hook": "Keep an editorial trail for every derivative asset.",
+  "caption": "A content tracker should do more than record what is scheduled. It should make the source and review process visible.\n\nFor each asset, record the original source, extracted idea, supporting context, target audience, platform, format, hook, caption, CTA, tracking link, editable file, final file, scheduled date, rights status and review status.\n\nThat trail lets a reviewer move from a published post back to the passage that supports it. It also makes revisions less mysterious.\n\nAutomation should make the work easier to inspect, not harder to explain.",
+  "cta": "Add source and review fields to your content tracker.",
+  "hashtags": [
+    "#ContentOperations",
+    "#EditorialWorkflow",
+    "#MarketingSystems"
+  ],
+  "slides": [],
+  "video_script": [],
+  "source_claims": [
+    "The source article lists source, idea, audience, platform, format, copy, link, files, date, rights and review fields for a tracker.",
+    "A reviewer should be able to trace an asset to its original source and working file."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-26"
+}

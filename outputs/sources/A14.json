@@ -1,0 +1,44 @@
+{
+  "asset_id": "A14",
+  "platform": "Instagram",
+  "format": "Carousel",
+  "content_pillar": "Platform-native storytelling",
+  "hook": "One idea, three platform-native treatments.",
+  "caption": "Repurposing is not posting the same thing three times. It is shaping one useful idea so each audience gets a complete, relevant experience. #PlatformNative #ContentRepurposing #SocialMediaEducation",
+  "cta": "Which format would you choose for a step-by-step idea?",
+  "hashtags": [
+    "#PlatformNative",
+    "#ContentRepurposing",
+    "#SocialMediaEducation"
+  ],
+  "slides": [
+    {
+      "title": "One idea. Three experiences.",
+      "body": "Start with a useful point from a long-form recording."
+    },
+    {
+      "title": "Short video",
+      "body": "Open with one clear promise, use concise narration and readable on-screen text."
+    },
+    {
+      "title": "Carousel",
+      "body": "Turn the process into steps. Give each slide one job."
+    },
+    {
+      "title": "LinkedIn post",
+      "body": "Explain the reasoning behind the recommendation and invite thoughtful discussion."
+    },
+    {
+      "title": "The editorial rule",
+      "body": "Every version should be useful on its own. Adapt the message, not just the dimensions."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "Short videos, carousels and LinkedIn posts have different presentation needs.",
+    "Every derivative asset should contribute useful value independently."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-15"
+}

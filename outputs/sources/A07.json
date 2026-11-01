@@ -1,0 +1,40 @@
+{
+  "asset_id": "A07",
+  "platform": "YouTube Shorts",
+  "format": "Short video",
+  "content_pillar": "Editorial repurposing",
+  "hook": "The best excerpt may be an explanation, not the loudest moment.",
+  "caption": "When reviewing a long recording, look beyond dramatic sound bites. A practical explanation, clear answer or memorable example can help a viewer more than an isolated reaction. Keep the excerpt complete and preserve its meaning. #PodcastClips #VideoRepurposing #YouTubeShorts",
+  "cta": "What makes you keep watching a useful clip? Share below.",
+  "hashtags": [
+    "#PodcastClips",
+    "#VideoRepurposing",
+    "#YouTubeShorts"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "LOUD DOESN'T MEAN USEFUL",
+      "narration": "The strongest moment may be a calm, clear explanation."
+    },
+    {
+      "on_screen_text": "FIND THE QUESTION",
+      "narration": "Look for a point where the speaker answers something viewers care about."
+    },
+    {
+      "on_screen_text": "KEEP THE EXAMPLE",
+      "narration": "Include enough context for the example to make sense."
+    },
+    {
+      "on_screen_text": "EDIT FOR CLARITY",
+      "narration": "Trim repetition, not the meaning."
+    }
+  ],
+  "source_claims": [
+    "Useful moments include clear explanations, practical steps and strong questions.",
+    "A selected moment should retain supporting context."
+  ],
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-08"
+}
