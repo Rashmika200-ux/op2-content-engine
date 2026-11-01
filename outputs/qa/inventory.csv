@@ -1,0 +1,56 @@
+﻿asset_id,platform,format,file,status,dimensions,duration,bytes
+A01,Instagram,Short video,outputs\assets\A01\A01.mp4,PRESENT,720x1280,00:00:20.00,668157
+A02,YouTube Shorts,Short video,outputs\assets\A02\A02.mp4,PRESENT,720x1280,00:00:20.00,533329
+A03,YouTube Shorts,Short video,outputs\assets\A03\A03.mp4,PRESENT,720x1280,00:00:20.00,548181
+A04,Instagram,Short video,outputs\assets\A04\A04.mp4,PRESENT,720x1280,00:00:20.00,629169
+A05,LinkedIn,Short video,outputs\assets\A05\A05.mp4,PRESENT,720x1280,00:00:20.00,586620
+A06,Instagram,Short video,outputs\assets\A06\A06.mp4,PRESENT,720x1280,00:00:20.00,490577
+A07,YouTube Shorts,Short video,outputs\assets\A07\A07.mp4,PRESENT,720x1280,00:00:20.00,485910
+A08,Instagram,Short video,outputs\assets\A08\A08.mp4,PRESENT,720x1280,00:00:20.00,538328
+A09,LinkedIn,Short video,outputs\assets\A09\A09.mp4,PRESENT,720x1280,00:00:20.00,496641
+A10,YouTube Shorts,Short video,outputs\assets\A10\A10.mp4,PRESENT,720x1280,00:00:20.00,619663
+A11,Instagram,Carousel,outputs\assets\A11\A11_slide_01.png,PRESENT,1080x1350,,33550
+A11,Instagram,Carousel,outputs\assets\A11\A11_slide_02.png,PRESENT,1080x1350,,30990
+A11,Instagram,Carousel,outputs\assets\A11\A11_slide_03.png,PRESENT,1080x1350,,29324
+A11,Instagram,Carousel,outputs\assets\A11\A11_slide_04.png,PRESENT,1080x1350,,33365
+A11,Instagram,Carousel,outputs\assets\A11\A11_slide_05.png,PRESENT,1080x1350,,30211
+A11,Instagram,Carousel,outputs\assets\A11\SLIDES.txt,PRESENT,,,111
+A12,Instagram,Carousel,outputs\assets\A12\A12_slide_01.png,PRESENT,1080x1350,,36429
+A12,Instagram,Carousel,outputs\assets\A12\A12_slide_02.png,PRESENT,1080x1350,,34346
+A12,Instagram,Carousel,outputs\assets\A12\A12_slide_03.png,PRESENT,1080x1350,,33939
+A12,Instagram,Carousel,outputs\assets\A12\A12_slide_04.png,PRESENT,1080x1350,,36077
+A12,Instagram,Carousel,outputs\assets\A12\A12_slide_05.png,PRESENT,1080x1350,,38542
+A12,Instagram,Carousel,outputs\assets\A12\SLIDES.txt,PRESENT,,,111
+A13,LinkedIn,Carousel,outputs\assets\A13\A13_slide_01.png,PRESENT,1080x1350,,31997
+A13,LinkedIn,Carousel,outputs\assets\A13\A13_slide_02.png,PRESENT,1080x1350,,32860
+A13,LinkedIn,Carousel,outputs\assets\A13\A13_slide_03.png,PRESENT,1080x1350,,31288
+A13,LinkedIn,Carousel,outputs\assets\A13\A13_slide_04.png,PRESENT,1080x1350,,32471
+A13,LinkedIn,Carousel,outputs\assets\A13\A13_slide_05.png,PRESENT,1080x1350,,34953
+A13,LinkedIn,Carousel,outputs\assets\A13\SLIDES.txt,PRESENT,,,111
+A14,Instagram,Carousel,outputs\assets\A14\A14_slide_01.png,PRESENT,1080x1350,,33764
+A14,Instagram,Carousel,outputs\assets\A14\A14_slide_02.png,PRESENT,1080x1350,,32119
+A14,Instagram,Carousel,outputs\assets\A14\A14_slide_03.png,PRESENT,1080x1350,,26670
+A14,Instagram,Carousel,outputs\assets\A14\A14_slide_04.png,PRESENT,1080x1350,,31370
+A14,Instagram,Carousel,outputs\assets\A14\A14_slide_05.png,PRESENT,1080x1350,,31950
+A14,Instagram,Carousel,outputs\assets\A14\SLIDES.txt,PRESENT,,,111
+A15,LinkedIn,Carousel,outputs\assets\A15\A15_slide_01.png,PRESENT,1080x1350,,36641
+A15,LinkedIn,Carousel,outputs\assets\A15\A15_slide_02.png,PRESENT,1080x1350,,35107
+A15,LinkedIn,Carousel,outputs\assets\A15\A15_slide_03.png,PRESENT,1080x1350,,34095
+A15,LinkedIn,Carousel,outputs\assets\A15\A15_slide_04.png,PRESENT,1080x1350,,31082
+A15,LinkedIn,Carousel,outputs\assets\A15\A15_slide_05.png,PRESENT,1080x1350,,37732
+A15,LinkedIn,Carousel,outputs\assets\A15\SLIDES.txt,PRESENT,,,111
+A16,Instagram,Graphic,outputs\assets\A16\A16.png,PRESENT,1080x1350,,59580
+A17,LinkedIn,Graphic,outputs\assets\A17\A17.png,PRESENT,1080x1350,,59041
+A18,Instagram,Graphic,outputs\assets\A18\A18.png,PRESENT,1080x1350,,67368
+A19,LinkedIn,Graphic,outputs\assets\A19\A19.png,PRESENT,1080x1350,,52870
+A20,Instagram,Graphic,outputs\assets\A20\A20.png,PRESENT,1080x1350,,61873
+A21,LinkedIn,Text post,outputs\assets\A21\A21.txt,PRESENT,,,776
+A22,LinkedIn,Text post,outputs\assets\A22\A22.txt,PRESENT,,,710
+A23,LinkedIn,Text post,outputs\assets\A23\A23.txt,PRESENT,,,743
+A24,LinkedIn,Text post,outputs\assets\A24\A24.txt,PRESENT,,,651
+A25,LinkedIn,Text post,outputs\assets\A25\A25.txt,PRESENT,,,730
+A26,LinkedIn,Text post,outputs\assets\A26\A26.txt,PRESENT,,,762
+A27,LinkedIn,Text post,outputs\assets\A27\A27.txt,PRESENT,,,668
+A28,LinkedIn,Text post,outputs\assets\A28\A28.txt,PRESENT,,,700
+A29,LinkedIn,Text post,outputs\assets\A29\A29.txt,PRESENT,,,726
+A30,LinkedIn,Text post,outputs\assets\A30\A30.txt,PRESENT,,,746
