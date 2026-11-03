@@ -1,0 +1,44 @@
+{
+  "asset_id": "A10",
+  "platform": "YouTube Shorts",
+  "format": "Short video",
+  "content_pillar": "Editorial review",
+  "hook": "Before scheduling, compare the post with the original.",
+  "caption": "Check names, dates, terminology, quotations, numbers and product descriptions. Then review the opening, readability, aspect ratio, duration, captions and permissions. An export is a file, not an approval. #ContentQA #VideoWorkflow #YouTubeShorts",
+  "cta": "Save this reminder for your next publishing review.",
+  "hashtags": [
+    "#ContentQA",
+    "#VideoWorkflow",
+    "#YouTubeShorts"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "EXPORT DOES NOT MEAN APPROVAL",
+      "narration": "A finished file still needs review."
+    },
+    {
+      "on_screen_text": "CHECK THE FACTS",
+      "narration": "Verify names, dates, terminology, quotations and numbers."
+    },
+    {
+      "on_screen_text": "CHECK THE FORMAT",
+      "narration": "Review readability, aspect ratio, duration and captions."
+    },
+    {
+      "on_screen_text": "CHECK PERMISSIONS",
+      "narration": "Confirm rights and the required disclosure before scheduling."
+    }
+  ],
+  "source_claims": [
+    "The source lists factual, hook, readability, aspect-ratio, duration, caption and permission checks before scheduling."
+  ],
+  "target_metric": "Average view duration",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-13",
+  "secondary_metric": "Viewed vs. swiped away",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

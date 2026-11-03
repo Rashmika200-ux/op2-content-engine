@@ -1,0 +1,32 @@
+{
+  "asset_id": "A18",
+  "platform": "Instagram",
+  "format": "Graphic",
+  "content_pillar": "Rights-aware production",
+  "hook": "Permission is part of production planning.",
+  "caption": "Slides, screens, photographs, music, fonts, logos, guest names and other people's voices may all need review. Confirm who owns each item and whether the intended use is permitted. Keep permission records with the project. #CreatorRights #ProductionPlanning #InstagramTips",
+  "cta": "Make a permissions list before you record.",
+  "hashtags": [
+    "#CreatorRights",
+    "#ProductionPlanning",
+    "#InstagramTips"
+  ],
+  "slides": [
+    {
+      "title": "Check before the camera rolls",
+      "body": "List supporting material, confirm ownership or permission, get necessary guest consent and keep records with the project."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source recommends identifying supporting material and confirming ownership or permitted use before recording."
+  ],
+  "target_metric": "Saves",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-21",
+  "secondary_metric": "Shares",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

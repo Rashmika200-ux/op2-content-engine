@@ -1,0 +1,48 @@
+{
+  "asset_id": "A14",
+  "platform": "Instagram",
+  "format": "Carousel",
+  "content_pillar": "Source mapping",
+  "hook": "Five fields that make a useful source map.",
+  "caption": "A source map helps an editor decide which moments can become standalone content. Record what was said, why it matters, the context and the limits before choosing a format. #SourceMapping #EditorialWorkflow #InstagramCarousel",
+  "cta": "Build this source map after your next recording.",
+  "hashtags": [
+    "#SourceMapping",
+    "#EditorialWorkflow",
+    "#InstagramCarousel"
+  ],
+  "slides": [
+    {
+      "title": "Start with a real moment",
+      "body": "Choose a section that contains a useful and complete idea."
+    },
+    {
+      "title": "1. Timestamp or section",
+      "body": "Record exactly where the moment appears."
+    },
+    {
+      "title": "2. Main idea",
+      "body": "Summarise the point without changing the speaker's meaning."
+    },
+    {
+      "title": "3. Context + limitations",
+      "body": "Note what a viewer needs and what the example does not prove."
+    },
+    {
+      "title": "4. Audience + format",
+      "body": "Suggest a suitable audience and treatment only if it stands alone."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source specifies timestamp, main idea, supporting context, limitations and audience or format as source-map details."
+  ],
+  "target_metric": "Saves",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-17",
+  "secondary_metric": "Shares",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

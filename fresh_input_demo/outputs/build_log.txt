@@ -1,0 +1,1 @@
+Assets in calendar: 30\nUnique assets: 30\nExisting media reused when present: yes\nCalendar: C:\Users\Arun\Downloads\incubrix_option2_engine\fresh_input_demo\outputs\calendar.csv\nUTM tagging: source/medium/campaign/content\nAnalytics collection: not verified\nHuman review required before publishing.\n

@@ -1,0 +1,48 @@
+{
+  "asset_id": "A15",
+  "platform": "LinkedIn",
+  "format": "Carousel",
+  "content_pillar": "Editorial review",
+  "hook": "The review path from recording to scheduled derivative.",
+  "caption": "A responsible workflow keeps the source, final file, copy, permissions and reviewer decision together. This sequence helps a small team see what is ready and what still needs attention. #ContentOperations #EditorialReview #LinkedInCarousel",
+  "cta": "Use this as the review sequence for your next content batch.",
+  "hashtags": [
+    "#ContentOperations",
+    "#EditorialReview",
+    "#LinkedInCarousel"
+  ],
+  "slides": [
+    {
+      "title": "Start with the original",
+      "body": "Keep the recording and its relevant context available."
+    },
+    {
+      "title": "Check the derivative",
+      "body": "Verify names, dates, terminology, quotations and product descriptions."
+    },
+    {
+      "title": "Review the format",
+      "body": "Check the opening, readability, aspect ratio, duration and captions."
+    },
+    {
+      "title": "Confirm permissions",
+      "body": "Verify every included element and required disclosure."
+    },
+    {
+      "title": "Keep the approval trail",
+      "body": "Store the editable file, final file, copy, link, date and reviewer decision."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source lists review against the original and requires editable source, final file, caption, CTA, tracking link, date, rights and reviewer decision to be kept together."
+  ],
+  "target_metric": "Engagement rate",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-18",
+  "secondary_metric": "Document views",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

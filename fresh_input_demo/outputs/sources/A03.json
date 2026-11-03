@@ -1,0 +1,44 @@
+{
+  "asset_id": "A03",
+  "platform": "YouTube Shorts",
+  "format": "Short video",
+  "content_pillar": "Context-preserving interviews",
+  "hook": "Ask whether an example is personal, typical or a general rule.",
+  "caption": "A strong clip can lose its meaning when an editor removes the context around it. When a guest shares an example, ask what it represents. Is it one person's experience, a typical case or a general rule? That distinction belongs in the source notes. #PodcastEditing #YouTubeCreators #EditorialAccuracy",
+  "cta": "Share this with an interviewer or editor.",
+  "hashtags": [
+    "#PodcastEditing",
+    "#YouTubeCreators",
+    "#EditorialAccuracy"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "AN EXAMPLE IS NOT ALWAYS A RULE",
+      "narration": "A sentence can sound universal outside its original context."
+    },
+    {
+      "on_screen_text": "ASK THE FOLLOW-UP",
+      "narration": "Is this personal experience, a typical case or a general rule?"
+    },
+    {
+      "on_screen_text": "KEEP THE LIMITATION",
+      "narration": "Record what the example does and does not show."
+    },
+    {
+      "on_screen_text": "EDIT WITHOUT DISTORTING",
+      "narration": "Preserve enough context for the clip to remain accurate."
+    }
+  ],
+  "source_claims": [
+    "The source says editors should distinguish personal experience, typical cases and general rules."
+  ],
+  "target_metric": "Average view duration",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-06",
+  "secondary_metric": "Viewed vs. swiped away",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

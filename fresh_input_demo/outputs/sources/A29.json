@@ -1,0 +1,27 @@
+{
+  "asset_id": "A29",
+  "platform": "LinkedIn",
+  "format": "Text post",
+  "content_pillar": "Measurement after publication",
+  "hook": "A metric is useful when it helps you make the next editorial decision.",
+  "caption": "Choose the primary measure before publishing, based on the job of the asset.\n\nA video may be assessed through watch time or completion. A how-to carousel may be assessed through saves. A professional-network post may be assessed through relevant comments or link clicks.\n\nThese are options, not promises. Record actual results after publication, interpret them in context and use them to improve the next batch.\n\nWhen there is no historical data, collect a baseline before setting a numeric target.",
+  "cta": "What metric would you choose for your next educational post?",
+  "hashtags": [
+    "#ContentMeasurement",
+    "#CreatorGrowth",
+    "#LinkedInMarketing"
+  ],
+  "slides": [],
+  "video_script": [],
+  "source_claims": [
+    "The source recommends format-appropriate metrics, recording real results after publication and establishing a baseline before numeric targets."
+  ],
+  "target_metric": "Meaningful comments",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-12-02",
+  "secondary_metric": "UTM-attributed landing-page sessions",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

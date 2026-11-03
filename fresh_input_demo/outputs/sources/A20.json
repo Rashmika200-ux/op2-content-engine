@@ -1,0 +1,32 @@
+{
+  "asset_id": "A20",
+  "platform": "Instagram",
+  "format": "Graphic",
+  "content_pillar": "Measurement after publication",
+  "hook": "Choose the metric before you publish. Record results afterwards.",
+  "caption": "Match the measure to the job of the asset. Watch time or completion may suit a video, saves may help assess a how-to carousel, and relevant comments or link clicks may help assess a professional-network post. These are options, not guaranteed results. #ContentMeasurement #CreatorWorkflow #InstagramTips",
+  "cta": "Choose one primary metric for your next asset.",
+  "hashtags": [
+    "#ContentMeasurement",
+    "#CreatorWorkflow",
+    "#InstagramTips"
+  ],
+  "slides": [
+    {
+      "title": "Measure with a purpose",
+      "body": "Choose one relevant metric before publishing. Record actual performance only after publication; establish a baseline before setting numeric goals."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source lists watch time or completion for video, saves for carousels and relevant comments or link clicks for professional-network posts as measurement options."
+  ],
+  "target_metric": "Saves",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-23",
+  "secondary_metric": "Shares",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

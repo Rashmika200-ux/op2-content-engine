@@ -1,0 +1,27 @@
+{
+  "asset_id": "A26",
+  "platform": "LinkedIn",
+  "format": "Text post",
+  "content_pillar": "Source mapping",
+  "hook": "A timestamp tells you where a moment is. Context tells you whether to use it.",
+  "caption": "After recording, map each promising moment with more than a timestamp.\n\nRecord the main idea, supporting context, limitations and a possible audience or format. Then decide whether the excerpt is understandable on its own.\n\nSome sections need the full conversation. Some examples are too specific. Some material cannot be reused because permission is missing.\n\nMark those limitations honestly. Not every moment needs to become a post.",
+  "cta": "Add a context and limitations field to your source map.",
+  "hashtags": [
+    "#SourceMapping",
+    "#EditorialWorkflow",
+    "#PodcastEditing"
+  ],
+  "slides": [],
+  "video_script": [],
+  "source_claims": [
+    "The source says a source map should contain timestamp, main idea, context, limitations and possible audience or format, and not every moment should be repurposed."
+  ],
+  "target_metric": "Meaningful comments",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-29",
+  "secondary_metric": "UTM-attributed landing-page sessions",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

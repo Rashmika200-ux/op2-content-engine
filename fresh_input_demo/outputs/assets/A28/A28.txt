@@ -1,0 +1,12 @@
+The final review should compare the derivative with the original recording.
+
+Before scheduling, check names, dates, terminology, quotations, numbers and product descriptions against the source.
+
+Then review whether the opening represents the content accurately. Check readability, aspect ratio, duration, captions and platform requirements. Verify permissions for every included element and add an appropriate disclosure where required.
+
+Keep the editable source, final file, caption, CTA, tracking link, scheduled date, rights status and reviewer decision together.
+
+A completed export is a draft until the review is complete.
+
+Which review check catches the most mistakes in your workflow?
+#ContentQA #EditorialReview #CreatorWorkflow

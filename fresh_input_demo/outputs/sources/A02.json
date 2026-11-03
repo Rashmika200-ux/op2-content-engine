@@ -1,0 +1,44 @@
+{
+  "asset_id": "A02",
+  "platform": "YouTube Shorts",
+  "format": "Short video",
+  "content_pillar": "Conversation structure",
+  "hook": "A conversation map is a guide, not a script.",
+  "caption": "Plan a simple route through the conversation: opening question, central explanation, concrete example, common misunderstanding, practical next step and closing summary. Leave room for natural discussion while keeping the audience's outcome in view. #PodcastTips #YouTubeShorts #ContentPlanning",
+  "cta": "Save this sequence before your next interview.",
+  "hashtags": [
+    "#PodcastTips",
+    "#YouTubeShorts",
+    "#ContentPlanning"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "MAP THE CONVERSATION",
+      "narration": "A useful map gives the discussion direction without scripting every word."
+    },
+    {
+      "on_screen_text": "OPEN WITH A QUESTION",
+      "narration": "Introduce the question the audience wants answered."
+    },
+    {
+      "on_screen_text": "BUILD THE EXPLANATION",
+      "narration": "Add an example and address a common misunderstanding."
+    },
+    {
+      "on_screen_text": "CLOSE WITH A NEXT STEP",
+      "narration": "Summarise the point and give the audience a practical takeaway."
+    }
+  ],
+  "source_claims": [
+    "The source describes a conversation map with an opening question, explanation, example, misunderstanding, next step and summary."
+  ],
+  "target_metric": "Average view duration",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-05",
+  "secondary_metric": "Viewed vs. swiped away",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

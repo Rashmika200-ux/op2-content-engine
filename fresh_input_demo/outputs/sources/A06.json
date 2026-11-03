@@ -1,0 +1,44 @@
+{
+  "asset_id": "A06",
+  "platform": "Instagram",
+  "format": "Short video",
+  "content_pillar": "Rights-aware production",
+  "hook": "Make a permissions list before you press record.",
+  "caption": "List the material that may appear: slides, screens, photographs, diagrams, music, fonts, logos, guest names and other people's voices or work. Confirm ownership or permission and keep the records with the project. #CreatorRights #PodcastWorkflow #InstagramTips",
+  "cta": "Create a permissions checklist for your next production.",
+  "hashtags": [
+    "#CreatorRights",
+    "#PodcastWorkflow",
+    "#InstagramTips"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "LIST WHAT WILL APPEAR",
+      "narration": "Think beyond the camera and microphone."
+    },
+    {
+      "on_screen_text": "CHECK EACH ELEMENT",
+      "narration": "Review slides, screens, images, music, fonts, logos and voices."
+    },
+    {
+      "on_screen_text": "CONFIRM PERMISSION",
+      "narration": "Check ownership, licences and consent for the intended use."
+    },
+    {
+      "on_screen_text": "KEEP THE RECORD",
+      "narration": "Store permission notes with the project files."
+    }
+  ],
+  "source_claims": [
+    "The source recommends listing supporting material and confirming ownership or permitted use before recording."
+  ],
+  "target_metric": "Average watch time",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-09",
+  "secondary_metric": "Shares",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

@@ -1,0 +1,27 @@
+{
+  "asset_id": "A23",
+  "platform": "LinkedIn",
+  "format": "Text post",
+  "content_pillar": "Context-preserving interviews",
+  "hook": "Ask one more question before turning a guest's example into a clip.",
+  "caption": "A guest shares a story that sounds like a strong takeaway. Before editing, ask what the story represents.\n\nIs it one person's experience? A typical case? A general rule? What would a first-time viewer need to know to understand it accurately?\n\nThose follow-ups protect the speaker's meaning and help the editor decide whether the moment can stand alone or needs the surrounding conversation.\n\nA compelling excerpt should not become a broader claim than the original supports.",
+  "cta": "What context question do you ask before approving a clip?",
+  "hashtags": [
+    "#PodcastGuests",
+    "#EditorialAccuracy",
+    "#VideoRepurposing"
+  ],
+  "slides": [],
+  "video_script": [],
+  "source_claims": [
+    "The source asks editors to distinguish personal experience, typical case and general rule, and retain context."
+  ],
+  "target_metric": "Meaningful comments",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-26",
+  "secondary_metric": "UTM-attributed landing-page sessions",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

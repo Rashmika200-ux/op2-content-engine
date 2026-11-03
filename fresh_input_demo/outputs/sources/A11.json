@@ -1,0 +1,48 @@
+{
+  "asset_id": "A11",
+  "platform": "Instagram",
+  "format": "Carousel",
+  "content_pillar": "Conversation structure",
+  "hook": "Build a six-part map for a more useful podcast conversation.",
+  "caption": "A conversation map keeps an interview focused without turning it into a rigid script. Use this sequence to prepare the discussion and leave space for natural follow-ups. #PodcastPlanning #InstagramCarousel #CreatorWorkflow",
+  "cta": "Save this map for your next recording.",
+  "hashtags": [
+    "#PodcastPlanning",
+    "#InstagramCarousel",
+    "#CreatorWorkflow"
+  ],
+  "slides": [
+    {
+      "title": "Start with the outcome",
+      "body": "Decide who the recording should help and what they should take away."
+    },
+    {
+      "title": "1. Opening question",
+      "body": "Introduce the audience's main question or problem."
+    },
+    {
+      "title": "2. Central explanation",
+      "body": "Give the speaker room to explain the key idea completely."
+    },
+    {
+      "title": "3. Example + misunderstanding",
+      "body": "Ask for a concrete example and address a common misconception."
+    },
+    {
+      "title": "4. Next step + summary",
+      "body": "Close with a practical action and a concise recap."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source describes a practical conversation map from opening question through closing summary."
+  ],
+  "target_metric": "Saves",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-14",
+  "secondary_metric": "Shares",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

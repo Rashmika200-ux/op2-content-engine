@@ -1,0 +1,27 @@
+{
+  "asset_id": "A30",
+  "platform": "LinkedIn",
+  "format": "Text post",
+  "content_pillar": "Responsible repurposing",
+  "hook": "The goal is not the largest possible number of posts.",
+  "caption": "A repurposing-ready recording captures useful ideas clearly, preserves context and permissions, and gives an editor enough information to make responsible adaptations.\n\nSome moments will support a standalone clip. Others need the full conversation. Some material should be left out because permission is missing or the context cannot be preserved.\n\nA smaller batch of useful, accurate content is better than forcing every recording into a fixed post count.\n\nPlan for clarity. Map the source. Adapt each format. Keep human review visible.",
+  "cta": "What makes you decide not to repurpose a particular moment?",
+  "hashtags": [
+    "#ResponsibleRepurposing",
+    "#ContentQuality",
+    "#CreatorWorkflow"
+  ],
+  "slides": [],
+  "video_script": [],
+  "source_claims": [
+    "The source's closing principle says repurposing should prioritize useful ideas, context, permissions and responsible adaptation rather than maximum post volume."
+  ],
+  "target_metric": "Meaningful comments",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-12-03",
+  "secondary_metric": "UTM-attributed landing-page sessions",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

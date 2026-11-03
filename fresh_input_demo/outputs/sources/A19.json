@@ -1,0 +1,32 @@
+{
+  "asset_id": "A19",
+  "platform": "LinkedIn",
+  "format": "Graphic",
+  "content_pillar": "Context-preserving editing",
+  "hook": "Context is part of the clip, not optional decoration.",
+  "caption": "A personal experience should not become a universal rule through editing. Keep the surrounding explanation and any limitations attached to the moment. A useful excerpt stands alone without losing the meaning of the original. #EditorialAccuracy #PodcastEditing #LinkedInContent",
+  "cta": "Add a context note to every selected excerpt.",
+  "hashtags": [
+    "#EditorialAccuracy",
+    "#PodcastEditing",
+    "#LinkedInContent"
+  ],
+  "slides": [
+    {
+      "title": "Keep the meaning intact",
+      "body": "Record whether the statement is an experience, typical case or general rule, and preserve the context needed to understand it."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source warns against turning a person's experience into a universal claim and says excerpts must retain context."
+  ],
+  "target_metric": "Engagement rate",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-22",
+  "secondary_metric": "Reactions and comments",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

@@ -1,0 +1,44 @@
+{
+  "asset_id": "A08",
+  "platform": "Instagram",
+  "format": "Short video",
+  "content_pillar": "Source mapping",
+  "hook": "Your source map needs more than a timestamp.",
+  "caption": "For each useful moment, record the timestamp, main idea, supporting context, limitations and possible audience or format. That gives the editor enough information to decide whether the excerpt can stand alone. #ContentRepurposing #EditorialWorkflow #ReelsTips",
+  "cta": "Use these five fields in your next source map.",
+  "hashtags": [
+    "#ContentRepurposing",
+    "#EditorialWorkflow",
+    "#ReelsTips"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "MAP THE MOMENT",
+      "narration": "A timestamp alone cannot explain why a section matters."
+    },
+    {
+      "on_screen_text": "CAPTURE THE IDEA",
+      "narration": "Write the main point in a clear sentence."
+    },
+    {
+      "on_screen_text": "ADD CONTEXT + LIMITS",
+      "narration": "Note what a viewer needs to understand and any caveats."
+    },
+    {
+      "on_screen_text": "CHOOSE AN AUDIENCE",
+      "narration": "Suggest a format only when the moment stands on its own."
+    }
+  ],
+  "source_claims": [
+    "The source specifies timestamp or section, main idea, supporting context, limitations and possible audience or format."
+  ],
+  "target_metric": "Average watch time",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-11",
+  "secondary_metric": "Shares",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

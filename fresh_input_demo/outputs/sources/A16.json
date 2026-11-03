@@ -1,0 +1,32 @@
+{
+  "asset_id": "A16",
+  "platform": "Instagram",
+  "format": "Graphic",
+  "content_pillar": "Audience-first recording design",
+  "hook": "One audience. One useful outcome. One editorial filter.",
+  "caption": "Before planning a podcast, identify who it should help and the question they are trying to answer. Write the intended outcome in one sentence. Use it to decide which sections belong in the conversation. #AudienceFirst #PodcastPlanning #CreatorTips",
+  "cta": "Write your central promise before your next recording.",
+  "hashtags": [
+    "#AudienceFirst",
+    "#PodcastPlanning",
+    "#CreatorTips"
+  ],
+  "slides": [
+    {
+      "title": "The central promise",
+      "body": "Who is this for? What are they trying to answer? What useful outcome should the recording deliver?"
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source recommends defining one audience, their question and a useful outcome before planning the recording."
+  ],
+  "target_metric": "Saves",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-19",
+  "secondary_metric": "Shares",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

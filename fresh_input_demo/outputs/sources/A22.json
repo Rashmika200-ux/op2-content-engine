@@ -1,0 +1,27 @@
+{
+  "asset_id": "A22",
+  "platform": "LinkedIn",
+  "format": "Text post",
+  "content_pillar": "Conversation structure",
+  "hook": "A conversation map can keep an interview focused without scripting it.",
+  "caption": "A useful map is a short sequence, not a word-for-word script.\n\nIt can move from an opening question to a central explanation, a concrete example, a common misunderstanding, a practical next step and a closing summary.\n\nFor each section, note what the audience should understand. Leave room for spontaneous discussion, but give the host a route back to the subject when the conversation wanders.\n\nStructure should support a natural conversation, not flatten it.",
+  "cta": "What section do you always include in an interview map?",
+  "hashtags": [
+    "#PodcastInterview",
+    "#ContentPlanning",
+    "#CreatorWorkflow"
+  ],
+  "slides": [],
+  "video_script": [],
+  "source_claims": [
+    "The source describes a non-rigid conversation map with opening, explanation, example, misunderstanding, next step and summary."
+  ],
+  "target_metric": "Meaningful comments",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-25",
+  "secondary_metric": "UTM-attributed landing-page sessions",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

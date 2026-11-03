@@ -1,0 +1,27 @@
+{
+  "asset_id": "A27",
+  "platform": "LinkedIn",
+  "format": "Text post",
+  "content_pillar": "Platform-native adaptation",
+  "hook": "A format should change the experience, not just the dimensions.",
+  "caption": "The same idea can support different treatments.\n\nA short video can focus on one complete takeaway. A carousel can explain a sequence or checklist. A professional-network post can develop the reasoning behind a recommendation. A newsletter can add detail that would be crowded in a short post.\n\nThe test is whether someone who sees only that version can understand and use it without searching for the original.\n\nReuse the idea. Redesign the experience.",
+  "cta": "How would you adapt one idea for two different formats?",
+  "hashtags": [
+    "#PlatformNative",
+    "#ContentRepurposing",
+    "#CreatorStrategy"
+  ],
+  "slides": [],
+  "video_script": [],
+  "source_claims": [
+    "The source describes distinct roles for short video, carousel, professional-network post and newsletter, and says each version should be useful independently."
+  ],
+  "target_metric": "Meaningful comments",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-30",
+  "secondary_metric": "UTM-attributed landing-page sessions",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

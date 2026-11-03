@@ -1,0 +1,44 @@
+{
+  "asset_id": "A05",
+  "platform": "LinkedIn",
+  "format": "Short video",
+  "content_pillar": "Verbal signposting",
+  "hook": "Give your editor verbal signposts, not artificial headings.",
+  "caption": "Phrases such as “Here is an example” or “The limitation is…” help listeners follow a discussion and make sections easier to locate in a transcript or timeline. Keep them natural. The goal is a clear conversation, not a speaker performing a list of labels. #PodcastProduction #ContentOperations #LinkedInVideo",
+  "cta": "Add two natural signposts to your next conversation map.",
+  "hashtags": [
+    "#PodcastProduction",
+    "#ContentOperations",
+    "#LinkedInVideo"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "HELP THE LISTENER FOLLOW",
+      "narration": "A signpost makes a change in the conversation easier to understand."
+    },
+    {
+      "on_screen_text": "SIGNAL AN EXAMPLE",
+      "narration": "Say when you are moving from explanation to an example."
+    },
+    {
+      "on_screen_text": "SIGNAL A LIMITATION",
+      "narration": "Make caveats clear instead of hiding them in the middle."
+    },
+    {
+      "on_screen_text": "KEEP IT NATURAL",
+      "narration": "Use signposts to clarify, not to make the conversation sound scripted."
+    }
+  ],
+  "source_claims": [
+    "The source explains that verbal signposts help listeners follow structure and help editors locate sections."
+  ],
+  "target_metric": "Video views",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-08",
+  "secondary_metric": "Engagement rate",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

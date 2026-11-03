@@ -1,0 +1,44 @@
+{
+  "asset_id": "A07",
+  "platform": "YouTube Shorts",
+  "format": "Short video",
+  "content_pillar": "Guest consent and privacy",
+  "hook": "A clean recording can still be unpublishable.",
+  "caption": "Before a guest joins, explain how the recording may be edited and distributed, then obtain the necessary consent. Check for private information, confidential screens or material the speaker is not authorised to share. #PodcastGuests #CreatorSafety #YouTubeShorts",
+  "cta": "Add consent and privacy to your pre-record checklist.",
+  "hashtags": [
+    "#PodcastGuests",
+    "#CreatorSafety",
+    "#YouTubeShorts"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "CHECK BEFORE THE SESSION",
+      "narration": "Good audio and video are not the only preparation."
+    },
+    {
+      "on_screen_text": "EXPLAIN THE USE",
+      "narration": "Tell guests how the recording may be edited and distributed."
+    },
+    {
+      "on_screen_text": "GET CONSENT",
+      "narration": "Obtain the necessary permission before using the recording."
+    },
+    {
+      "on_screen_text": "PROTECT PRIVATE MATERIAL",
+      "narration": "Avoid confidential screens and unauthorised information."
+    }
+  ],
+  "source_claims": [
+    "The source requires explaining editing and distribution to guests, obtaining consent and avoiding private or confidential material."
+  ],
+  "target_metric": "Average view duration",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-10",
+  "secondary_metric": "Viewed vs. swiped away",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

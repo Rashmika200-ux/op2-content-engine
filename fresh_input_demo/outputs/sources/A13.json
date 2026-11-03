@@ -1,0 +1,48 @@
+{
+  "asset_id": "A13",
+  "platform": "LinkedIn",
+  "format": "Carousel",
+  "content_pillar": "Rights-aware production",
+  "hook": "The pre-recording permissions checklist for a podcast.",
+  "caption": "Supporting material can include much more than the visible guest. List every element that may appear, confirm ownership or permission for the intended use, and keep the records with the project. #CreatorRights #PodcastProduction #LinkedInCarousel",
+  "cta": "Share this checklist with your production team.",
+  "hashtags": [
+    "#CreatorRights",
+    "#PodcastProduction",
+    "#LinkedInCarousel"
+  ],
+  "slides": [
+    {
+      "title": "List the supporting material",
+      "body": "Consider slides, screens, photographs, diagrams, music, fonts, logos and voices."
+    },
+    {
+      "title": "Check ownership",
+      "body": "Identify who owns each item and who can authorise its use."
+    },
+    {
+      "title": "Confirm the intended use",
+      "body": "Check that permission or licensing covers editing and distribution."
+    },
+    {
+      "title": "Get guest consent",
+      "body": "Explain how the recording may be used and obtain necessary consent."
+    },
+    {
+      "title": "Keep permission records",
+      "body": "Store approvals with the project. Exclude private or unauthorised material."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source lists supporting material and requires ownership, permission or consent to be checked."
+  ],
+  "target_metric": "Engagement rate",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-16",
+  "secondary_metric": "Document views",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

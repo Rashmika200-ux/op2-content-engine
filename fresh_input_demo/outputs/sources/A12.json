@@ -1,0 +1,48 @@
+{
+  "asset_id": "A12",
+  "platform": "Instagram",
+  "format": "Carousel",
+  "content_pillar": "Question-led interviews",
+  "hook": "Five follow-up questions that make answers easier to edit.",
+  "caption": "The right follow-up helps a speaker complete an idea. Use these prompts to define terms, explain choices, add examples and preserve limitations before the editor begins. #PodcastInterview #ContentPlanning #InstagramCarousel",
+  "cta": "Keep this question list beside your interview notes.",
+  "hashtags": [
+    "#PodcastInterview",
+    "#ContentPlanning",
+    "#InstagramCarousel"
+  ],
+  "slides": [
+    {
+      "title": "Ask beyond the headline",
+      "body": "A strong conclusion may need more context for a first-time viewer."
+    },
+    {
+      "title": "Define the term",
+      "body": "What does that word or phrase mean in this conversation?"
+    },
+    {
+      "title": "Explain the choice",
+      "body": "Why does this decision matter?"
+    },
+    {
+      "title": "Give a concrete example",
+      "body": "Can you describe a case or sequence?"
+    },
+    {
+      "title": "Name the limitation",
+      "body": "When might this advice not apply?"
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source recommends follow-up questions that define terms, explain choices, give examples, describe sequences and identify limitations."
+  ],
+  "target_metric": "Saves",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-15",
+  "secondary_metric": "Shares",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

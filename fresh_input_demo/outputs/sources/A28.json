@@ -1,0 +1,27 @@
+{
+  "asset_id": "A28",
+  "platform": "LinkedIn",
+  "format": "Text post",
+  "content_pillar": "Editorial review",
+  "hook": "The final review should compare the derivative with the original recording.",
+  "caption": "Before scheduling, check names, dates, terminology, quotations, numbers and product descriptions against the source.\n\nThen review whether the opening represents the content accurately. Check readability, aspect ratio, duration, captions and platform requirements. Verify permissions for every included element and add an appropriate disclosure where required.\n\nKeep the editable source, final file, caption, CTA, tracking link, scheduled date, rights status and reviewer decision together.\n\nA completed export is a draft until the review is complete.",
+  "cta": "Which review check catches the most mistakes in your workflow?",
+  "hashtags": [
+    "#ContentQA",
+    "#EditorialReview",
+    "#CreatorWorkflow"
+  ],
+  "slides": [],
+  "video_script": [],
+  "source_claims": [
+    "The source lists factual, hook, readability, platform, permission, disclosure and record-keeping checks before scheduling."
+  ],
+  "target_metric": "Meaningful comments",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-12-01",
+  "secondary_metric": "UTM-attributed landing-page sessions",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

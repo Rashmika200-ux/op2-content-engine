@@ -1,0 +1,32 @@
+{
+  "asset_id": "A17",
+  "platform": "LinkedIn",
+  "format": "Graphic",
+  "content_pillar": "Verbal signposting",
+  "hook": "A signpost helps the audience follow the conversation.",
+  "caption": "“Here is an example.” “There are three steps.” “The limitation is…” Simple verbal signposts help listeners follow the structure and help editors locate sections in a transcript or timeline. Keep them natural. #PodcastProduction #EditorialWorkflow #LinkedInContent",
+  "cta": "Add a few natural signposts to your conversation map.",
+  "hashtags": [
+    "#PodcastProduction",
+    "#EditorialWorkflow",
+    "#LinkedInContent"
+  ],
+  "slides": [
+    {
+      "title": "Make the structure audible",
+      "body": "Signal examples, steps and limitations naturally so listeners can follow and editors can navigate the recording."
+    }
+  ],
+  "video_script": [],
+  "source_claims": [
+    "The source describes verbal signposts as aids for listeners and editors."
+  ],
+  "target_metric": "Engagement rate",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-20",
+  "secondary_metric": "Reactions and comments",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

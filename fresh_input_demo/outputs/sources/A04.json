@@ -1,0 +1,44 @@
+{
+  "asset_id": "A04",
+  "platform": "Instagram",
+  "format": "Short video",
+  "content_pillar": "Question-led recording",
+  "hook": "Replace 'Tell me more' with a question that completes the idea.",
+  "caption": "A useful follow-up can ask a speaker to define a term, explain why a choice matters, give an example, describe a sequence or name a limitation. Those extra details help an editor shape a complete excerpt later. #PodcastInterview #CreatorTips #ReelsStrategy",
+  "cta": "Try one of these follow-ups in your next interview.",
+  "hashtags": [
+    "#PodcastInterview",
+    "#CreatorTips",
+    "#ReelsStrategy"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "MAKE THE ANSWER COMPLETE",
+      "narration": "A broad prompt may not produce a self-contained explanation."
+    },
+    {
+      "on_screen_text": "DEFINE THE TERM",
+      "narration": "Ask the speaker to explain unfamiliar language."
+    },
+    {
+      "on_screen_text": "ASK FOR AN EXAMPLE",
+      "narration": "Invite a concrete case or a step-by-step sequence."
+    },
+    {
+      "on_screen_text": "NAME THE LIMITATION",
+      "narration": "Ask when the recommendation may not apply."
+    }
+  ],
+  "source_claims": [
+    "The source lists follow-ups that define terms, explain choices, give examples, describe sequences or identify limitations."
+  ],
+  "target_metric": "Average watch time",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-07",
+  "secondary_metric": "Shares",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

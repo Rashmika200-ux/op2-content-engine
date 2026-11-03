@@ -1,0 +1,27 @@
+{
+  "asset_id": "A21",
+  "platform": "LinkedIn",
+  "format": "Text post",
+  "content_pillar": "Audience-first recording design",
+  "hook": "A podcast brief should describe the audience, not just the topic.",
+  "caption": "“A podcast about creativity” is a topic. It is not yet an editorial brief.\n\nTry describing the person the recording should help, the question they are trying to answer and the useful outcome they should leave with.\n\nThat one-sentence promise can guide the questions, examples and follow-ups. It also helps you decide which interesting detours provide necessary context and which ones pull the conversation away from its purpose.\n\nStart with the person. Then plan the episode.",
+  "cta": "Write a one-sentence audience promise for your next episode.",
+  "hashtags": [
+    "#PodcastPlanning",
+    "#AudienceFirst",
+    "#CreatorWorkflow"
+  ],
+  "slides": [],
+  "video_script": [],
+  "source_claims": [
+    "The source says a broad audience label is not specific enough and recommends defining the audience's question and useful outcome."
+  ],
+  "target_metric": "Meaningful comments",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-24",
+  "secondary_metric": "UTM-attributed landing-page sessions",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

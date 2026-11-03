@@ -1,0 +1,44 @@
+{
+  "asset_id": "A01",
+  "platform": "Instagram",
+  "format": "Short video",
+  "content_pillar": "Audience-first recording design",
+  "hook": "Before you plan the questions, decide who the episode is for.",
+  "caption": "A recording is easier to repurpose when it has a clear audience and useful outcome. Name the person you want to help, write the question they need answered, then use that promise to decide which sections belong in the conversation. #PodcastPlanning #CreatorWorkflow #InstagramReels",
+  "cta": "Save this prompt for your next recording.",
+  "hashtags": [
+    "#PodcastPlanning",
+    "#CreatorWorkflow",
+    "#InstagramReels"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "START WITH THE PERSON",
+      "narration": "Who should this recording help?"
+    },
+    {
+      "on_screen_text": "NAME THE QUESTION",
+      "narration": "What are they trying to understand or decide?"
+    },
+    {
+      "on_screen_text": "WRITE ONE OUTCOME",
+      "narration": "Describe the useful takeaway in one sentence."
+    },
+    {
+      "on_screen_text": "USE IT AS A FILTER",
+      "narration": "Keep sections that support the promise or provide necessary context."
+    }
+  ],
+  "source_claims": [
+    "The source recommends defining one audience and one useful outcome before planning questions or slides."
+  ],
+  "target_metric": "Average watch time",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-04",
+  "secondary_metric": "Shares",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}

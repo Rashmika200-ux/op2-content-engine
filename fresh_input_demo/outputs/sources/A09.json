@@ -1,0 +1,44 @@
+{
+  "asset_id": "A09",
+  "platform": "LinkedIn",
+  "format": "Short video",
+  "content_pillar": "Platform-native adaptation",
+  "hook": "One idea can travel. Its presentation should change.",
+  "caption": "A short video can deliver one complete takeaway. A carousel can explain a sequence or checklist. A professional-network post can develop the reasoning behind a recommendation. Adapt the experience so each version is useful on its own. #ContentStrategy #Repurposing #LinkedInVideo",
+  "cta": "Which format would make your next idea easiest to use?",
+  "hashtags": [
+    "#ContentStrategy",
+    "#Repurposing",
+    "#LinkedInVideo"
+  ],
+  "slides": [],
+  "video_script": [
+    {
+      "on_screen_text": "ONE IDEA, DIFFERENT TREATMENTS",
+      "narration": "Do not just resize the same post."
+    },
+    {
+      "on_screen_text": "VIDEO",
+      "narration": "Focus on one complete takeaway and a concise opening."
+    },
+    {
+      "on_screen_text": "CAROUSEL",
+      "narration": "Use slides to explain a sequence or checklist."
+    },
+    {
+      "on_screen_text": "PROFESSIONAL POST",
+      "narration": "Develop the reasoning and context behind the advice."
+    }
+  ],
+  "source_claims": [
+    "The source describes different roles for short video, carousel and professional-network posts."
+  ],
+  "target_metric": "Video views",
+  "rights_checked": false,
+  "ai_label_needed": false,
+  "scheduled_date": "2026-11-12",
+  "secondary_metric": "Engagement rate",
+  "measurement_window_days": 7,
+  "target_method": "Establish a seven-day baseline after publication; set a numeric threshold only when supported by actual results.",
+  "tracking_status": "UTM metadata will be added by the local build workflow; live analytics collection and attribution are not verified."
+}
