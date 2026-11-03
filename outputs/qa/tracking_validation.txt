@@ -1,0 +1,10 @@
+asset_count=30
+unique_utm_links=30
+unique_utm_content=30
+all_utm_source_present=True
+all_utm_medium_social=True
+all_utm_campaign_correct=True
+all_utm_content_matches_asset=True
+all_target_metrics_present=True
+analytics_collection_verified=False
+rights_checks_approved=0_of_30

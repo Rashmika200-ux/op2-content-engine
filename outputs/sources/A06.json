@@ -36,5 +36,10 @@
   ],
   "rights_checked": false,
   "ai_label_needed": false,
-  "scheduled_date": "2026-11-07"
+  "scheduled_date": "2026-11-07",
+  "target_metric": "Average watch time",
+  "secondary_metric": "Shares; UTM-attributed landing-page sessions",
+  "measurement_window_days": 7,
+  "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+  "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
 }

@@ -43,7 +43,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-02"
+      "scheduled_date": "2026-11-02",
+      "target_metric": "Average watch time",
+      "secondary_metric": "Shares; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A02",
@@ -83,7 +88,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-03"
+      "scheduled_date": "2026-11-03",
+      "target_metric": "Average view duration",
+      "secondary_metric": "Viewed vs. swiped away; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A03",
@@ -123,7 +133,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-04"
+      "scheduled_date": "2026-11-04",
+      "target_metric": "Average view duration",
+      "secondary_metric": "Viewed vs. swiped away; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A04",
@@ -167,7 +182,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-05"
+      "scheduled_date": "2026-11-05",
+      "target_metric": "Average watch time",
+      "secondary_metric": "Shares; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A05",
@@ -211,7 +231,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-06"
+      "scheduled_date": "2026-11-06",
+      "target_metric": "Video views",
+      "secondary_metric": "Engagement rate; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A06",
@@ -251,7 +276,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-07"
+      "scheduled_date": "2026-11-07",
+      "target_metric": "Average watch time",
+      "secondary_metric": "Shares; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A07",
@@ -291,7 +321,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-08"
+      "scheduled_date": "2026-11-08",
+      "target_metric": "Average view duration",
+      "secondary_metric": "Viewed vs. swiped away; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A08",
@@ -336,7 +371,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-09"
+      "scheduled_date": "2026-11-09",
+      "target_metric": "Average watch time",
+      "secondary_metric": "Shares; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A09",
@@ -380,7 +420,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-10"
+      "scheduled_date": "2026-11-10",
+      "target_metric": "Video views",
+      "secondary_metric": "Engagement rate; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A10",
@@ -424,7 +469,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-11"
+      "scheduled_date": "2026-11-11",
+      "target_metric": "Average view duration",
+      "secondary_metric": "Viewed vs. swiped away; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A11",
@@ -467,7 +517,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-12"
+      "scheduled_date": "2026-11-12",
+      "target_metric": "Saves",
+      "secondary_metric": "Shares; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A12",
@@ -511,7 +566,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-13"
+      "scheduled_date": "2026-11-13",
+      "target_metric": "Saves",
+      "secondary_metric": "Shares; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A13",
@@ -554,7 +614,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-14"
+      "scheduled_date": "2026-11-14",
+      "target_metric": "Engagement rate",
+      "secondary_metric": "Document views; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A14",
@@ -598,7 +663,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-15"
+      "scheduled_date": "2026-11-15",
+      "target_metric": "Saves",
+      "secondary_metric": "Shares; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A15",
@@ -642,7 +712,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-16"
+      "scheduled_date": "2026-11-16",
+      "target_metric": "Engagement rate",
+      "secondary_metric": "Document views; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A16",
@@ -669,7 +744,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-17"
+      "scheduled_date": "2026-11-17",
+      "target_metric": "Saves",
+      "secondary_metric": "Shares; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A17",
@@ -696,7 +776,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-18"
+      "scheduled_date": "2026-11-18",
+      "target_metric": "Engagement rate",
+      "secondary_metric": "Reactions and comments; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A18",
@@ -723,7 +808,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-19"
+      "scheduled_date": "2026-11-19",
+      "target_metric": "Saves",
+      "secondary_metric": "Shares; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A19",
@@ -750,7 +840,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-20"
+      "scheduled_date": "2026-11-20",
+      "target_metric": "Engagement rate",
+      "secondary_metric": "Reactions and comments; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A20",
@@ -778,7 +873,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-21"
+      "scheduled_date": "2026-11-21",
+      "target_metric": "Saves",
+      "secondary_metric": "Shares; UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A21",
@@ -801,7 +901,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-22"
+      "scheduled_date": "2026-11-22",
+      "target_metric": "Meaningful comments",
+      "secondary_metric": "UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A22",
@@ -824,7 +929,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-23"
+      "scheduled_date": "2026-11-23",
+      "target_metric": "Meaningful comments",
+      "secondary_metric": "UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A23",
@@ -847,7 +957,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-24"
+      "scheduled_date": "2026-11-24",
+      "target_metric": "Meaningful comments",
+      "secondary_metric": "UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A24",
@@ -870,7 +985,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-25"
+      "scheduled_date": "2026-11-25",
+      "target_metric": "Meaningful comments",
+      "secondary_metric": "UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A25",
@@ -893,7 +1013,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-26"
+      "scheduled_date": "2026-11-26",
+      "target_metric": "Meaningful comments",
+      "secondary_metric": "UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A26",
@@ -916,7 +1041,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-27"
+      "scheduled_date": "2026-11-27",
+      "target_metric": "Meaningful comments",
+      "secondary_metric": "UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A27",
@@ -939,7 +1069,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-28"
+      "scheduled_date": "2026-11-28",
+      "target_metric": "Meaningful comments",
+      "secondary_metric": "UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A28",
@@ -962,7 +1097,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-29"
+      "scheduled_date": "2026-11-29",
+      "target_metric": "Meaningful comments",
+      "secondary_metric": "UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A29",
@@ -985,7 +1125,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-11-30"
+      "scheduled_date": "2026-11-30",
+      "target_metric": "Meaningful comments",
+      "secondary_metric": "UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     },
     {
       "asset_id": "A30",
@@ -1008,7 +1153,12 @@
       ],
       "rights_checked": false,
       "ai_label_needed": false,
-      "scheduled_date": "2026-12-01"
+      "scheduled_date": "2026-12-01",
+      "target_metric": "Meaningful comments",
+      "secondary_metric": "UTM-attributed landing-page sessions",
+      "measurement_window_days": 7,
+      "target_method": "Set a numeric threshold after the first 7-day baseline. No historical performance baseline was supplied; this is a measurement plan, not a benchmark.",
+      "tracking_status": "UTM parameters generated; live analytics collection and attribution not verified."
     }
   ]
 }
