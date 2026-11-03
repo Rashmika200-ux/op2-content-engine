@@ -72,145 +72,57 @@ def _fit_font(draw: ImageDraw.ImageDraw, text: str, start: int, min_size: int,
     return font, _wrap(draw, text, font, max_width)[:max_lines]
 
 
-
 def _draw_panel(size: tuple[int, int], title: str, body: str,
                 label: str = "CREATOR WORKFLOW") -> Image.Image:
-    """Render a social card with measured title/body zones and a protected footer."""
+    """Render a static social card with bounded text zones (no footer overlap)."""
     w, h = size
     im = Image.new("RGB", size, PALE)
     d = ImageDraw.Draw(im)
-
     margin = int(w * 0.065)
-    inner_x = margin + int(w * 0.055)
-    inner_w = w - 2 * inner_x
-
+    card = (margin, margin, w - margin, h - margin)
     radius = max(18, int(w * 0.035))
-    d.rounded_rectangle(
-        (margin, margin, w - margin, h - margin),
-        radius=radius, fill=WHITE, outline=LIGHT,
-        width=max(2, w // 360)
-    )
+    d.rounded_rectangle(card, radius=radius, fill=WHITE, outline=LIGHT, width=max(2, w // 360))
 
-    # Header
     header_h = int(h * 0.115)
-    d.rounded_rectangle(
-        (margin, margin, w - margin, margin + header_h),
-        radius=radius, fill=NAVY
-    )
-
+    d.rounded_rectangle((margin, margin, w - margin, margin + header_h),
+                        radius=radius, fill=NAVY)
+    label_font = _font(max(14, int(w * 0.020)), True)
     label_text = str(label).upper()[:56]
-    label_size = max(14, int(w * 0.020))
-    label_font = _font(label_size, True)
-    label_max_width = w - 2 * (margin + int(w * 0.045))
+    d.text((margin + int(w * .045), margin + int(header_h * .38)),
+           label_text, font=label_font, fill=TEAL)
 
-    while label_size > 12 and d.textbbox(
-        (0, 0), label_text, font=label_font
-    )[2] > label_max_width:
-        label_size -= 1
-        label_font = _font(label_size, True)
+    inner_x = margin + int(w * .055)
+    inner_w = w - 2 * inner_x
+    content_top = margin + header_h + int(h * .105)
+    footer_top = h - margin - int(h * .145)
 
-    label_bbox = d.textbbox((0, 0), label_text, font=label_font)
-    label_y = margin + (header_h - (label_bbox[3] - label_bbox[1])) // 2
-    d.text(
-        (margin + int(w * 0.045), label_y),
-        label_text, font=label_font, fill=TEAL
-    )
-
-    # Reserve footer space before positioning any content.
-    footer_h = int(h * 0.105)
-    footer_bottom = h - margin - int(h * 0.045)
-    footer_top = footer_bottom - footer_h
-    content_top = margin + header_h + int(h * 0.085)
-    content_bottom = footer_top - int(h * 0.055)
-
-    # Fit title into a bounded title region.
-    title_start = max(28, int(w * 0.061))
-    title_min = max(23, int(w * 0.034))
-    title_max_height = int(h * 0.28)
-
-    chosen_title = None
-    for size_px in range(title_start, title_min - 1, -1):
-        font = _font(size_px, True)
-        lines = _wrap(d, title, font, inner_w)
-        line_h = max(size_px + 8, int(size_px * 1.30))
-        if len(lines) <= 3 and len(lines) * line_h <= title_max_height:
-            chosen_title = (font, lines, line_h)
-            break
-
-    if chosen_title is None:
-        font = _font(title_min, True)
-        lines = _wrap(d, title, font, inner_w)[:3]
-        line_h = max(title_min + 8, int(title_min * 1.30))
-        chosen_title = (font, lines, line_h)
-
-    title_font, title_lines, title_line_h = chosen_title
+    title_font, title_lines = _fit_font(d, title, int(w * .061), int(w * .039),
+                                         inner_w, 4, True)
     title_y = content_top
-
+    title_spacing = int(title_font.size * 1.42)
     for line in title_lines:
         d.text((inner_x, title_y), line, font=title_font, fill=NAVY)
-        title_y += title_line_h
+        title_y += title_spacing
 
-    # Measure available body space after the title.
-    body_y = title_y + int(h * 0.035)
-    available_h = max(0, content_bottom - body_y)
-
-    body_start = max(18, int(w * 0.027))
-    body_min = max(16, int(w * 0.018))
-
-    chosen_body = None
-    for size_px in range(body_start, body_min - 1, -1):
-        font = _font(size_px, False)
-        lines = _wrap(d, body, font, inner_w)
-        line_h = max(size_px + 8, int(size_px * 1.55))
-        if len(lines) * line_h <= available_h:
-            chosen_body = (font, lines, line_h)
-            break
-
-    if chosen_body is None:
-        font = _font(body_min, False)
-        lines = _wrap(d, body, font, inner_w)
-        line_h = max(body_min + 8, int(body_min * 1.55))
-        max_lines = max(0, available_h // line_h)
-        lines = lines[:max_lines]
-
-        # Add a visible truncation marker without exceeding the text width.
-        if lines and len(_wrap(d, body, font, inner_w)) > max_lines:
-            last = lines[-1].rstrip(" .")
-            while last and d.textbbox(
-                (0, 0), last + "?", font=font
-            )[2] > inner_w:
-                last = last[:-1]
-            lines[-1] = last + "?"
-
-        chosen_body = (font, lines, line_h)
-
-    body_font, body_lines, body_line_h = chosen_body
-
-    # Draw only inside the measured content region.
+    body_font = _font(max(19, int(w * .027)), False)
+    body_lines = _wrap(d, body, body_font, inner_w)
+    body_y = title_y + int(h * .038)
+    line_h = int(body_font.size * 1.8)
+    max_body_lines = max(1, (footer_top - body_y - int(h * .035)) // line_h)
+    if len(body_lines) > max_body_lines:
+        body_lines = body_lines[:max_body_lines]
+        if body_lines:
+            body_lines[-1] = body_lines[-1].rstrip(" .") + "…"
     for line in body_lines:
-        bbox = d.textbbox((inner_x, body_y), line, font=body_font)
-        if bbox[3] > content_bottom:
-            break
         d.text((inner_x, body_y), line, font=body_font, fill=MUTED)
-        body_y += body_line_h
+        body_y += line_h
 
-    # Footer is drawn last and never overlaps the body region.
-    footer = (inner_x, footer_top, w - inner_x, footer_bottom)
-    d.rounded_rectangle(
-        footer, radius=max(12, int(w * 0.018)), fill=TEAL
-    )
-
+    footer = (inner_x, footer_top, w - inner_x, h - margin - int(h * .045))
+    d.rounded_rectangle(footer, radius=max(12, int(w * .018)), fill=TEAL)
     footer_text = "Create once. Adapt with purpose."
-    footer_font = _font(max(14, int(w * 0.018)), True)
-    footer_bbox = d.textbbox((0, 0), footer_text, font=footer_font)
-    footer_text_h = footer_bbox[3] - footer_bbox[1]
-    footer_text_y = footer_top + (footer_h - footer_text_h) // 2
-
-    d.text(
-        (footer[0] + int(w * 0.025), footer_text_y),
-        footer_text, font=footer_font, fill=NAVY
-    )
-
+    footer_font = _font(max(14, int(w * .018)), True)
+    d.text((footer[0] + int(w * .025), footer[1] + int(h * .032)),
+           footer_text, font=footer_font, fill=NAVY)
     return im
 
 
@@ -276,8 +188,20 @@ def _make_video_scene(asset: dict[str, Any], scene: dict[str, Any],
     return im
 
 
+def _make_transition_background(size: tuple[int, int]) -> Image.Image:
+    """Create a text-free background used between scenes to prevent ghosted text."""
+    w, h = size
+    im = Image.new("RGB", size, DARK)
+    d = ImageDraw.Draw(im)
+    d.ellipse((int(w * .60), -int(h * .10), int(w * 1.18), int(h * .25)),
+              fill=(20, 51, 73))
+    d.ellipse((-int(w * .24), int(h * .73), int(w * .40), int(h * 1.10)),
+              fill=(18, 48, 65))
+    return im
+
+
 def _write_video(asset: dict[str, Any], folder: Path) -> Path:
-    """Render a 20-second 9:16 silent prototype in a low-memory frame stream."""
+    """Render a 20-second 9:16 silent prototype with clean fade-through-background transitions."""
     ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
     path = folder / f"{asset['asset_id']}.mp4"
     width, height, fps, seconds = 720, 1280, 24, 20
@@ -298,16 +222,28 @@ def _write_video(asset: dict[str, Any], folder: Path) -> Path:
     proc = subprocess.Popen(command, stdin=subprocess.PIPE,
                             stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
     frames_per_scene = fps * seconds // scene_count
-    fade_frames = max(1, int(fps * 0.30))
+
+    # Fade the previous scene out before fading the next scene in. Never
+    # blend two text-bearing scenes directly, which caused doubled/ghosted text.
+    transition_frames = max(2, int(fps * 0.34))
+    fade_out_frames = transition_frames // 2
+    fade_in_frames = transition_frames - fade_out_frames
+    transition_background = _make_transition_background((width, height))
     previous: Image.Image | None = None
+
     try:
         for index, scene in enumerate(scenes):
             current = _make_video_scene(asset, scene, index, scene_count, (width, height))
             for local_frame in range(frames_per_scene):
-                frame = current
-                if previous is not None and local_frame < fade_frames:
-                    alpha = (local_frame + 1) / fade_frames
-                    frame = Image.blend(previous, current, alpha)
+                if previous is None or local_frame >= transition_frames:
+                    frame = current
+                elif local_frame < fade_out_frames:
+                    alpha = (local_frame + 1) / fade_out_frames
+                    frame = Image.blend(previous, transition_background, alpha)
+                else:
+                    alpha = (local_frame - fade_out_frames + 1) / fade_in_frames
+                    frame = Image.blend(transition_background, current, alpha)
+
                 # Smooth progress indicator along the bottom edge.
                 frame = frame.copy()
                 draw = ImageDraw.Draw(frame)

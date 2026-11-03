@@ -1,4 +1,1 @@
-Assets built: 30
-Unique assets: 30
-Calendar: C:\Users\Arun\Downloads\incubrix_option2_engine\outputs\calendar.csv
-Human review required before publishing.
+Assets in calendar: 30\nUnique assets: 30\nExisting media reused when present: yes\nCalendar: C:\Users\Arun\Downloads\incubrix_option2_engine\outputs\calendar.csv\nUTM tagging: source/medium/campaign/content\nAnalytics collection: not verified\nHuman review required before publishing.\n

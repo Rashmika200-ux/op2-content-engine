@@ -578,7 +578,7 @@
       "platform": "LinkedIn",
       "format": "Carousel",
       "content_pillar": "Responsible creator workflow",
-      "hook": "The five checks between a draft and a ready-to-publish asset.",
+      "hook": "Four checks between a draft and a ready-to-publish asset.",
       "caption": "A draft is not ready just because it exists. Use this review sequence to protect accuracy, platform fit, rights and measurement before scheduling. #ContentOperations #EditorialReview #LinkedInContent",
       "cta": "Share this checklist with your content reviewer.",
       "hashtags": [
@@ -1138,7 +1138,7 @@
       "format": "Text post",
       "content_pillar": "Measurement and consistency",
       "hook": "Automation should remove repetition without hiding judgement.",
-      "caption": "A repeatable content workflow can flag missing captions, empty calls to action, duplicate hooks, unsupported claims and incomplete rights checks. It can keep editable sources and final files together, too.\n\nBut automation should not silently overwrite an earlier asset or mark a draft ready just because a file exists. A useful system reports what it created, how long the run took and which items still need human attention.\n\nThe goal is not to remove editorial judgement. It is to make good judgement easier to apply consistently.",
+      "caption": "A well-designed content workflow should flag missing captions, empty calls to action, duplicate hooks, unsupported claims and incomplete rights checks. It should keep editable sources and final files together, too.\n\nIt should also avoid silently overwriting an earlier asset or marking a draft ready just because a file exists. A useful system should report what it created, how long the run took and which items still need human attention.\n\nThe goal is not to remove editorial judgement. It is to make good judgement easier to apply consistently.",
       "cta": "What is one repetitive content task you would automate while keeping human review?",
       "hashtags": [
         "#MarketingAutomation",
